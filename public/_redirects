@@ -12,3 +12,8 @@
 /multi-angle-workflow/* /resources/multi-angle-workflow/:splat 301
 /seedance-2-5-camera-guide /resources/seedance-2-5-camera-guide/ 301
 /seedance-2-5-camera-guide/* /resources/seedance-2-5-camera-guide/:splat 301
+
+# Fish static hero and shared fonts: preserve previously published asset URLs.
+/resources/fish-creative-mcp-workflow/clips/airlock-preview.mp4 /resources/fish-creative-mcp-workflow/ 301
+/resources/fish-creative-mcp-workflow/assets/Inter.ttf /resources/_shared/fonts/Inter.woff2 301
+/resources/fish-creative-mcp-workflow/assets/Gilroy.woff /resources/_shared/fonts/Gilroy.woff2 301
