@@ -1,0 +1,14 @@
+# Resource pages moved under /resources/ on 2026-11-27. Keep these forever:
+# old links in YouTube descriptions, pinned comments, Gumroad and DMs depend on them.
+/flow-prompt /resources/flow-prompt/ 301
+/flow-prompt/* /resources/flow-prompt/:splat 301
+/gif-workflow /resources/gif-workflow/ 301
+/gif-workflow/* /resources/gif-workflow/:splat 301
+/gpt-vs-nano-prompts /resources/gpt-vs-nano-prompts/ 301
+/gpt-vs-nano-prompts/* /resources/gpt-vs-nano-prompts/:splat 301
+/gta-preset /resources/gta-preset/ 301
+/gta-preset/* /resources/gta-preset/:splat 301
+/multi-angle-workflow /resources/multi-angle-workflow/ 301
+/multi-angle-workflow/* /resources/multi-angle-workflow/:splat 301
+/seedance-2-5-camera-guide /resources/seedance-2-5-camera-guide/ 301
+/seedance-2-5-camera-guide/* /resources/seedance-2-5-camera-guide/:splat 301

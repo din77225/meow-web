@@ -1,0 +1,144 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fish Creative MCP + Seedance 2.5 Prompts | Mia Meow</title>
+<meta name="description" content="The prompts from the voice-first AI filmmaking tutorial with Fish Creative MCP, Drama 3 and Seedance 2.5.">
+<link rel="canonical" href="https://miameow.ai/resources/fish-creative-mcp-workflow/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:Gilroy;src:url(assets/Gilroy.woff) format("woff");font-weight:800;font-display:swap}
+@font-face{font-family:Inter;src:url(assets/Inter.ttf) format("truetype");font-weight:100 900;font-display:swap}
+:root{--bg:#171020;--paper:#241a31;--ink:#fbf7ff;--soft:#c8bdd2;--line:rgba(255,255,255,.12);--pink:#f4d00a;--pink-soft:rgba(123,84,179,.28);--butter:#00c4cc;--code:#2d203d;--purple:#7b54b3;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(circle at 84% 7%,rgba(123,84,179,.38),transparent 34%),radial-gradient(circle at 8% 38%,rgba(0,196,204,.10),transparent 24%),var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:Gilroy,Inter,sans-serif;font-weight:800;letter-spacing:-.02em;line-height:1.15;text-wrap:balance;margin:0}
+h1{font-size:clamp(2.2rem,5vw,3.6rem)} h2{font-size:clamp(1.6rem,3vw,2.2rem)} h3{font-size:1.2rem}
+p{margin:0;max-width:65ch} a{color:var(--pink)}
+.eyebrow{font:600 .75rem/1 Inter;letter-spacing:.14em;text-transform:uppercase;color:var(--pink)}
+section{padding-block:56px;border-top:1px solid var(--line)}
+.stack{display:flex;flex-direction:column;gap:14px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.pill{display:inline-block;align-self:flex-start;font:600 .72rem/1 Inter;padding:6px 10px;border-radius:99px;background:var(--pink-soft);color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:8px;font:700 .95rem Inter;padding:12px 18px;border-radius:12px;border:0;background:var(--pink);color:#171020;cursor:pointer;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--pink);border:1.5px solid var(--pink)}.btn.small{padding:8px 12px;font-size:.85rem}
+header{padding-block:64px 40px}.hero{display:grid;gap:28px;grid-template-columns:1.3fr 1fr;align-items:center}@media (max-width:760px){.hero{grid-template-columns:1fr}}
+.hero video,.hero .ph{width:100%;aspect-ratio:16/9;border-radius:18px;border:1px solid var(--line);display:block;background:#0f0a16}
+pre{margin:0;background:var(--code);border:1px solid var(--line);border-radius:12px;padding:16px;overflow-x:auto;font:13px/1.55 "JetBrains Mono",ui-monospace,monospace;white-space:pre-wrap}
+.muted{color:var(--soft)} .small{font-size:.85rem}
+.toast{position:fixed;bottom:max(20px,env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);background:#f4d00a;color:#171020;font-weight:600;padding:10px 16px;border-radius:10px;font-size:.9rem;opacity:0;transition:opacity .2s;pointer-events:none;z-index:9}.toast.on{opacity:1}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}nav.toc a{font-size:.85rem;padding:6px 12px;border-radius:99px;border:1px solid var(--line);color:var(--ink);text-decoration:none;background:var(--paper)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding-block:22px 0}.brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none}.brand img{width:48px;height:34px}.brand b{font:800 21px/1 Gilroy,Inter,sans-serif}
+.navlink{color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:10px 15px;font-weight:700;font-size:.9rem}
+.footer{border-top:1px solid var(--line);padding-block:32px 48px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--soft);font-size:13px}
+.socials{display:flex;gap:10px}.socials a{width:40px;height:40px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;color:var(--ink);transition:.22s}.socials a:hover{background:var(--purple);transform:translateY(-3px)}.socials svg{width:19px;height:19px}
+.five{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}.five div{border-radius:12px;padding:12px;font-weight:700;color:#171020}.five small{display:block;font-size:.7rem;letter-spacing:.12em;opacity:.7}@media (max-width:760px){.five{grid-template-columns:1fr 1fr}}
+.c1{background:#7b54b3;color:#fff!important}.c2{background:#c8bdd2}.c3{background:#00c4cc}.c4{background:#fbf7ff}.c5{background:#f4d00a}
+.exwrap{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:center}@media (max-width:760px){.exwrap{grid-template-columns:1fr}}.exclip{position:relative;aspect-ratio:16/9;background:#0f0a16;border-radius:16px;overflow:hidden;border:1px solid var(--line)}.exclip video{width:100%;height:100%;object-fit:cover;display:block}.exclip span{position:absolute;inset:0;display:grid;place-items:center;font:800 2.2rem Gilroy,Inter,sans-serif;color:rgba(255,255,255,.14)}.exclip.ok span{display:none}.ex{font-size:1.05rem;line-height:2}.ex span{border-radius:6px;padding:2px 6px;color:#171020}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.tools input{flex:1;min-width:200px;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:11px 14px;color:var(--ink);font:inherit}
+.chip{background:var(--paper);border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:600 .85rem Inter;cursor:pointer}.chip i{font-style:normal;color:var(--soft);margin-left:4px}.chip.on{background:var(--pink);color:#171020;border-color:var(--pink)}.chip.on i{color:#171020}
+#moves{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.mv{padding:0;overflow:hidden;cursor:pointer;text-align:left;color:inherit;font:inherit;transition:.2s}.mv:hover{transform:translateY(-3px);border-color:var(--pink)}.mv[hidden]{display:none}
+.mv .clip{position:relative;aspect-ratio:16/9;background:#0f0a16}.mv video{width:100%;height:100%;object-fit:cover;display:block}.mv .clip span{position:absolute;inset:0;display:grid;place-items:center;font:800 2.2rem Gilroy,Inter,sans-serif;color:rgba(255,255,255,.14)}.mv .clip.ok span{display:none}
+.mv .b{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px}.mv .n{font:800 .8rem Inter;color:var(--pink);letter-spacing:.1em}.mv p{font-size:.88rem;color:var(--soft)}
+dialog{background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:18px;padding:0;width:min(760px,calc(100vw - 24px));max-height:calc(100vh - 24px)}dialog::backdrop{background:rgba(10,6,16,.78)}
+.dl{padding:22px;display:flex;flex-direction:column;gap:12px}.dl video,.dl .ph{width:100%;aspect-ratio:16/9;border-radius:12px;background:#0f0a16;display:block}.dl label{font:600 .72rem/1 Inter;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin-top:6px}
+.x{position:absolute;right:12px;top:12px;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;font-size:18px;z-index:2}
+.draft{background:#f4d00a;color:#171020;font-weight:700;padding:8px 14px;border-radius:10px;font-size:.85rem;margin-top:14px}
+
+
+.clip img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}.clip span{z-index:1}.clip img{opacity:.95}.meta{font-size:.78rem;color:var(--soft)} details{border:1px solid var(--line);border-radius:14px;padding:18px}summary{cursor:pointer;font-weight:700}details pre{white-space:pre-wrap;overflow-wrap:anywhere}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #1cece3;outline-offset:4px}.hub-note{font-size:.8rem}.dl .btn{align-self:start}.has-deal{position:relative}.deal{position:absolute;top:-11px;right:-8px;background:#ffd23f;color:#1b1024;font:800 11px/1 Inter,system-ui,sans-serif;letter-spacing:.02em;padding:5px 8px;border-radius:999px;white-space:nowrap;box-shadow:0 2px 8px rgba(0,0,0,.35);transform:rotate(3deg)}.ph{min-height:150px}.hero img{width:100%;border-radius:18px}.notes{border-left:3px solid #f4d00a;padding-left:14px}.dl a{color:#1cece3}.dl pre{font-size:.95rem} @media print{.draft,.nav,.tools,.toast,dialog,.socials{display:none}body{background:#fff;color:#111}.grid{display:block}.mv{break-inside:avoid;color:#111}.clip{display:none}section{break-inside:avoid}}
+.refs{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}.refs figure{margin:0;background:var(--paper);border:1px solid var(--line);border-radius:12px;overflow:hidden}.refs img,.refs video{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#0f0a16}.refs figcaption{padding:8px 10px;font-size:.8rem;color:var(--soft)}.refs b{color:var(--pink);font-weight:700}.refs.tiny{grid-template-columns:repeat(auto-fill,minmax(92px,110px))}.refs.tiny img{aspect-ratio:1/1}.refs.tiny figcaption{padding:5px 7px;font-size:.7rem;line-height:1.3}.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}#dlg a.btn.has-deal:not(.ghost){color:#171020}.btn:not(.ghost) .deal{background:#fff}
+.part{display:grid;grid-template-columns:150px 1fr;gap:14px;align-items:start}.part h3{font-size:1rem;color:var(--pink)}@media (max-width:760px){.part{grid-template-columns:1fr}}
+.hero video{pointer-events:none}.fine{font-size:11px;line-height:1.5;color:rgba(200,189,210,.7);max-width:none}
+video{-webkit-touch-callout:none}
+.btn.yt{background:#ff3b30;color:#fff}.mv .go{margin-top:6px;font:700 .85rem Inter;color:var(--pink)}.mv:hover .go{text-decoration:underline}
+.cta-strip{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:22px}
+
+.btn.yt{background:#ff3b30;color:#fff}
+.yt-embed{position:relative;width:100%;aspect-ratio:16/9;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#000}.yt-embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.hero video{width:100%;aspect-ratio:16/9;border-radius:18px;border:1px solid var(--line);display:block;background:#0f0a16;object-fit:cover;pointer-events:none}
+.url{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.url code{background:var(--code);border:1px solid var(--line);border-radius:10px;padding:10px 14px;font:600 15px/1 "JetBrains Mono",ui-monospace,monospace;color:#fff}
+.flow{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}@media (max-width:760px){.flow{grid-template-columns:1fr}}
+.flow div{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-weight:700}.flow small{display:block;font:800 .72rem Inter;letter-spacing:.14em;color:var(--butter);margin-bottom:4px}
+.prompt-grid{display:grid;gap:16px;grid-template-columns:repeat(2,1fr)}@media (max-width:760px){.prompt-grid{grid-template-columns:1fr}}
+.pc{padding:0;overflow:hidden}.pc img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;-webkit-user-drag:none;user-select:none}.pc .b{padding:16px 18px 18px;display:flex;flex-direction:column;gap:10px}
+.brand b{white-space:nowrap}
+.bubble{background:#efe9f7;color:#1b1424;border-radius:16px 16px 4px 16px;padding:12px 14px;font-size:.95rem;line-height:1.5}.bubble .who{display:block;font:700 .68rem/1 Inter;letter-spacing:.12em;text-transform:uppercase;color:#7b54b3;margin-bottom:6px}
+.community{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:14px;padding:4px 22px}.community p{max-width:52ch}.btn.community-btn{background:transparent;color:#5ee6ea;border:1.5px solid rgba(0,196,204,.6)}.btn.community-btn:hover{background:rgba(0,196,204,.12)}
+.note{border-left:3px solid var(--butter);padding:4px 0 4px 14px}
+</style></head><body><div class="wrap">
+<header class="nav"><a class="brand" href="https://miameow.ai/" target="_blank" rel="noopener"><img src="assets/logo.svg" alt=""><b>mia meow</b></a><a class="navlink" href="#prompts">Jump to the prompts</a></header>
+<header><div class="hero"><div class="stack">
+<span class="eyebrow">Fish Creative MCP guide</span>
+<h1>Direct the voice first, then make the video</h1>
+<p>The prompts from the tutorial, ready to copy.</p>
+<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:6px"><a class="btn yt yt-link" href="https://www.youtube.com/@miameowai" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 12s0-3.4-.4-5c-.2-1.3-1.2-2.3-2.5-2.5C18.3 4 12 4 12 4s-6.3 0-8.1.5C2.6 4.7 1.6 5.7 1.4 7 1 8.6 1 12 1 12s0 3.4.4 5c.2 1.3 1.2 2.3 2.5 2.5 1.8.5 8.1.5 8.1.5s6.3 0 8.1-.5c1.3-.2 2.3-1.2 2.5-2.5.4-1.6.4-5 .4-5ZM9.8 15.5v-7l6 3.5-6 3.5Z"/></svg>Watch on YouTube</a><a class="btn ghost has-deal" href="https://fish.audio?fpr=miameowai" target="_blank" rel="noopener sponsored">Try Fish Audio<span class="deal" >Black Friday · 50% off</span></a></div>
+</div><div id="heroMedia"><!-- VIDEO SLOT: set YT_URL at publish; the hero preview becomes the YouTube embed --><video class="auto" data-src="clips/airlock-preview.mp4" poster="clips/airlock-poster.jpg" muted loop playsinline preload="none" disablepictureinpicture controlslist="nodownload noplaybackrate noremoteplayback"></video></div></div></header>
+
+<section id="setup" class="stack"><span class="eyebrow">Before you start</span><h2>Connect Fish Creative MCP to Claude</h2>
+<p>Add it as a custom connector in Claude with this server URL, then sign in to Fish Audio and allow access.</p>
+<div class="url"><code id="mcpurl">https://api.fish.audio/mcp</code><button class="btn small" data-copy="mcpurl">Copy URL</button><a class="btn small ghost" href="https://docs.fish.audio/overview/mcp" target="_blank" rel="noopener">Setup guide</a></div>
+</section>
+
+<section id="prompts" class="stack"><span class="eyebrow">The prompts</span><h2>Three steps, inside one Claude chat</h2>
+<div class="note stack" style="gap:8px"><p>With Fish Creative MCP you don't need image or video generator prompts. You just tell Claude what you want in plain words, and Claude writes the detailed prompt and makes it for you.</p><p>These are the main things I said, not the whole chat. In the video you'll see more back and forth, like asking Claude to fix a line, re-take a voice or try an image again. You don't need my exact words. Just talk to Claude the way you normally would.</p></div>
+<div class="flow"><div><small>STEP 1</small>Describe the scene</div><div><small>STEP 2</small>Direct the voice</div><div><small>STEP 3</small>Turn it into video</div></div>
+
+<h3 style="margin-top:14px">Step 1 · Tell Claude the scene</h3>
+<div class="card stack"><p class="meta">Replace the placeholder with your own voice's model ID, or describe the voice you want.</p><div class="bubble"><span class="who">Me to Claude</span><span id="01-scene-exact">Use Fish Audio. Create a short comedy dialogue scene between an astronaut who is locked outside her spaceship with forty seconds of air, and the ship&#x27;s AI, which insists on reading her the terms and conditions first. Set it up as a voice acting scene in Fish Audio, use my own voice ([YOUR VOICE MODEL ID]) for the astronaut and a robot-like voice for the ship&#x27;s AI, and show me the price before you perform the whole scene.</span></div><div><button class="btn small" data-copy="01-scene-exact">Copy prompt</button></div></div>
+<p class="muted small">Step 2 happens by ear: listen to the scene and ask Claude, or the Fish Audio page, to re-take only the lines that need it. The video shows how.</p>
+
+<h3 style="margin-top:14px">Step 3 · Ask Claude for the reference images</h3>
+<p class="muted small">This is all I said to Claude for each image, in the same chat. Claude wrote the full image prompts. Start with the character sheet, then the scene, then make the location and the AI from the scene.</p>
+<div class="prompt-grid">
+<article class="card pc"><img src="assets/character-sheet.jpg" alt="@Image1 · Character sheet" loading="lazy" draggable="false"><div class="b"><h3>@Image1 · Character sheet</h3><p class="meta">Attach a few photos of your face.</p><div class="bubble"><span class="who">Me to Claude</span>Use Fish Audio to create a character sheet of me as an astronaut with GPT Image 2.6, using the attached image as my face reference. Keep my face the same as the reference.
+
+Two big close-ups of my face in the helmet: one front, one at 45 degrees. Then three full body shots: front, side and back. White spacesuit with purple details. Neutral grey background. No text.</div></div></article>
+<article class="card pc"><img src="assets/airlock.jpg" alt="The scene" loading="lazy" draggable="false"><div class="b"><h3>The scene</h3><p class="meta">Attach the character sheet and your face photos.</p><div class="bubble"><span class="who">Me to Claude</span>Use the character sheet and my face photos. Make one image of her floating outside a spaceship airlock, with Earth behind her. One hand is on the closed door, and she is begging a small round screen on the wall beside the door. The screen shows a glowing smiley face. 16:9.</div></div></article>
+<article class="card pc"><img src="assets/location.jpg" alt="@Image2 · Location" loading="lazy" draggable="false"><div class="b"><h3>@Image2 · Location</h3><p class="meta">Attach the scene image.</p><div class="bubble"><span class="who">Me to Claude</span>Take this image and remove the people. Give me only the location, with the same lighting.</div></div></article>
+<article class="card pc"><img src="assets/ship-ai.jpg" alt="@Image3 · Ship&#x27;s AI" loading="lazy" draggable="false"><div class="b"><h3>@Image3 · Ship's AI</h3><p class="meta">Attach the scene image.</p><div class="bubble"><span class="who">Me to Claude</span>Give me a close-up of the small round screen mounted on the spaceship in this image, with the same lighting.</div></div></article>
+</div>
+
+<h3 style="margin-top:14px">Step 3 · The video prompt Claude wrote</h3>
+<div class="card stack"><p class="meta">I asked Claude to write the Seedance 2.5 prompt in this order: a short scene summary, a tag and a job for each reference, the audio line, shot by shot with seconds, then the look and what we don't want. Paste it into your chat and ask Claude to use it as a structure for your own scene. Attach @Image1, @Image2, @Image3 and the voice acting from Step 2 as @Audio1.</p>
+<pre id="05b-video-whole-seconds">A cinematic four-shot sci-fi comedy scene outside a spaceship airlock, photoreal, with clean hard cuts. Every cut changes the camera angle clearly. Keep one consistent location, lighting and costume across all shots.
+
+References:
+@Image1 is the astronaut (character sheet). Keep her suit, helmet and face the same in every shot, with all of her hair inside the helmet.
+@Image2 is the location: the outside of the ship at the airlock door, with Earth behind.
+@Image3 is the ship&#x27;s AI: a round screen on the hull with a glowing smiley face.
+@Audio1 is the dialogue. Use its voices, tone, emotion and timing, with lip sync on the astronaut.
+
+The ship&#x27;s AI screen is matte dark glass with no reflections. No face, no person and no helmet ever appears in the screen. Only the amber smiley face is on it.
+
+[0-6s] Wide shot at the location in @Image2. The astronaut from @Image1 flies in fast from the left, drifting weightless, and grabs the door frame. She is already facing the ship&#x27;s AI and starts talking right away, out of breath, without pausing or looking anywhere else: &quot;Open the airlock. I have forty seconds of air.&quot;
+[6-13s] Over her shoulder, the round screen from @Image3 is the subject. The smiley face pulses gently with each word, calm and polite: &quot;Of course. Before I open the door, please listen to our updated terms and conditions.&quot; In the blurred foreground she holds on to the door frame, waiting, her shoulders heave. She does not hit anything and does not speak in this shot.
+[13-15s] Tight frontal close-up of her face through the helmet glass. She is furious, teeth gritted, and slams her gloved fist on the screen at the edge of the frame as she snaps: &quot;Skip. Skip it!&quot;
+[15-22s] Close-up of the smiley face screen from her point of view. The face stays perfectly cheerful and pulses gently with each word: &quot;I&#x27;m sorry. Skipping is a premium feature. Section one. Definitions.&quot;
+
+Only the character named in each shot speaks. Realistic cinematic lighting, weightless drift. No reflections on the AI screen, no music, no subtitles, no text on screen.</pre><div><button class="btn small" data-copy="05b-video-whole-seconds">Copy prompt</button></div></div>
+</section>
+
+<section class="stack"><div class="cta-strip"><div class="stack" style="gap:6px"><h3>See the whole workflow in action</h3><p class="muted small">The voice acting, the re-takes and the full scene are in the video.</p></div><div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn yt yt-link" href="https://www.youtube.com/@miameowai" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 12s0-3.4-.4-5c-.2-1.3-1.2-2.3-2.5-2.5C18.3 4 12 4 12 4s-6.3 0-8.1.5C2.6 4.7 1.6 5.7 1.4 7 1 8.6 1 12 1 12s0 3.4.4 5c.2 1.3 1.2 2.3 2.5 2.5 1.8.5 8.1.5 8.1.5s6.3 0 8.1-.5c1.3-.2 2.3-1.2 2.5-2.5.4-1.6.4-5 .4-5ZM9.8 15.5v-7l6 3.5-6 3.5Z"/></svg>Watch on YouTube</a><a class="btn ghost has-deal" href="https://fish.audio?fpr=miameowai" target="_blank" rel="noopener sponsored">Try Fish Audio<span class="deal" >Black Friday · 50% off</span></a></div></div>
+<div class="community" data-community-cta><p class="muted small" data-community-line>Want more prompts like these? I post prompts and experiments I don't always put on YouTube in my free community.</p><a class="btn small community-btn" data-community-button href="https://www.skool.com/ai-creator-labs-2150" target="_blank" rel="noopener">Join my Skool community</a></div></section>
+
+<footer class="footer"><div class="stack" style="gap:8px"><a class="brand" href="https://miameow.ai/" target="_blank" rel="noopener"><img src="assets/logo.svg" alt=""><b>mia meow</b></a><div>© 2026 Mia Meow. All rights reserved.</div><div class="fine">Sponsored by Fish Audio. Fish Audio links are affiliate links, so I may earn a commission at no extra cost to you.</div></div>
+<nav class="socials" aria-label="Follow Mia Meow"><a href="https://www.youtube.com/@miameowai" target="_blank" rel="noopener" aria-label="Mia Meow on YouTube"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 12s0-3.4-.4-5c-.2-1.3-1.2-2.3-2.5-2.5C18.3 4 12 4 12 4s-6.3 0-8.1.5C2.6 4.7 1.6 5.7 1.4 7 1 8.6 1 12 1 12s0 3.4.4 5c.2 1.3 1.2 2.3 2.5 2.5 1.8.5 8.1.5 8.1.5s6.3 0 8.1-.5c1.3-.2 2.3-1.2 2.5-2.5.4-1.6.4-5 .4-5ZM9.8 15.5v-7l6 3.5-6 3.5Z"/></svg></a><a href="https://www.instagram.com/miameowai/" target="_blank" rel="noopener" aria-label="Mia Meow on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.skool.com/ai-creator-labs-2150" target="_blank" rel="noopener" aria-label="Mia Meow community on Skool"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2"/><path d="M3 20c0-4 2.5-6 6-6s6 2 6 6M15 15c3 0 5 1.7 5 5"/></svg></a></nav></footer>
+</div><div class="toast" id="toast">Copied</div>
+<script>
+/* CONFIG. YT_URL: paste the tutorial link at publish; every "Watch on YouTube" button uses it and the hero preview becomes the YouTube embed. Empty = buttons open the channel.
+   DEAL_END: Fish Audio Black Friday (Hans's email, Nov 24 to Dec 4, 2026): the tag hides itself after Dec 4, 23:59 Vancouver time. */
+const YT_URL="";
+const DEAL_END=Date.parse("2026-12-05T07:59:00Z");
+if(Date.now()>DEAL_END)document.querySelectorAll(".deal").forEach(e=>e.remove());
+if(YT_URL){document.querySelectorAll(".yt-link").forEach(a=>a.href=YT_URL);const id=(YT_URL.match(/(?:youtu\.be\/|v=)([\w-]{11})/)||[])[1];
+ if(id)document.getElementById("heroMedia").innerHTML='<div class="yt-embed"><iframe src="https://www.youtube-nocookie.com/embed/'+id+'?rel=0" title="Voice-first AI filmmaking with Fish Creative MCP" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>';}
+const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){if(!v.src)v.src=v.dataset.src;v.play().catch(()=>{})}else v.pause()}),{threshold:.25});
+document.querySelectorAll("video[data-src]").forEach(v=>io.observe(v));
+document.querySelectorAll("video,img").forEach(m=>m.addEventListener("contextmenu",e=>e.preventDefault()));
+const toast=document.getElementById("toast");
+document.addEventListener("click",async e=>{const b=e.target.closest("[data-copy]");if(!b)return;const t=document.getElementById(b.dataset.copy).textContent;
+ try{await navigator.clipboard.writeText(t)}catch(_){const a=document.createElement("textarea");a.value=t;document.body.appendChild(a);a.select();document.execCommand("copy");a.remove()}
+ toast.classList.add("on");setTimeout(()=>toast.classList.remove("on"),1400);});
+</script><script src="/resources/_shared/cta.js" defer></script>
+</body></html>

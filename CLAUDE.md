@@ -30,14 +30,19 @@ miameow.ai works HERE. Read this before editing.
 |---|---|---|
 | `/` homepage | `index.html`, `src/creator.js`, `public/creator-site/` | Static HTML with progressive enhancement |
 | `/links` | `public/links/index.html` | Static (folded-in link-in-bio) |
-| `/flow-prompt/` | `public/flow-prompt/index.html` | Static |
+| `/resources/<slug>/` | `public/resources/<slug>/index.html` | Static resource pages (prompts, guides). Every new one goes here. Shared community CTA: `public/resources/_shared/cta.js` |
 | `/ai-marketing-course/` | `public/ai-marketing-course/` | Static, WIP, unlinked |
 | `/privacy.html`, `/404.html` | `public/` | Static |
 
 The homepage is the approved dark creator design with the personal footer (2026-09-24). Edit its markup in `index.html`, behavior in `src/creator.js`, and styles/media in `public/creator-site/`. `scripts/prerender.mjs` refreshes the ten-video rail and subscriber fallback after Vite. `src/App.tsx` is the retired React design and is no longer loaded. Local studies in `design-explorations/` are not deployed.
 
 No client-side router. Cloudflare serves static files first and falls back to
-`404.html` for unknown paths, so no `_redirects` file is needed.
+`404.html` for unknown paths.
+
+`public/_redirects` holds 301 redirects. Resource pages moved from the root to
+`/resources/<slug>/` on 2026-11-27; the old URLs redirect there. Never delete
+those lines: old links in YouTube descriptions, Gumroad and DMs depend on them.
+If a page ever moves again, add a redirect line instead of breaking the old URL.
 
 ## The video lists update THEMSELVES — do not hand-edit the data files
 Three build-time scripts run inside `npm run build`. Their JSON outputs are

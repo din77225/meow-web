@@ -87,5 +87,6 @@
     [subject,action].forEach(el=>el.addEventListener('input',update));update();
     document.querySelectorAll('.copy').forEach(button=>button.addEventListener('click',async()=>{await navigator.clipboard.writeText(document.getElementById(button.dataset.copy).value);toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),1300)}));
   </script>
+<script src="/resources/_shared/cta.js" defer></script>
 </body>
 </html>
