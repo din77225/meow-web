@@ -1,7 +1,8 @@
 # miameow.ai robots.txt
 # Search / citation crawlers (Google, Bing, ChatGPT search, Claude, Perplexity)
-# are allowed so AI answers can find and cite this site. Training crawlers are
-# not blocked for now. Course pages are not ready and stay off limits.
+# are allowed so AI answers can find and cite this site. AI training is
+# disallowed (Cloudflare AI Crawl Control, Training = Disallow, 2026-11-27;
+# Cloudflare prepends its managed block above). Course pages stay off limits.
 # Test any change with: python3 _skills/aeo-optimizer/scripts/aeo_audit.py https://miameow.ai
 
 User-agent: *
@@ -13,7 +14,6 @@ Disallow: /ai-marketing-course/
 # AI search and citation bots: explicitly allowed (same rules as above).
 User-agent: OAI-SearchBot
 User-agent: ChatGPT-User
-User-agent: ClaudeBot
 User-agent: Claude-SearchBot
 User-agent: Claude-User
 User-agent: PerplexityBot
