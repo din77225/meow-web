@@ -79,3 +79,15 @@
 /* Header and biography social links: quiet icons with accessible hit areas. */
 .creator .nav:has(.header-instagram){gap:16px}.creator .nav:has(.header-instagram) #nav-links{margin-left:auto}.header-instagram{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex-shrink:0;color:var(--muted)}.header-instagram svg{width:22px;height:22px}.header-instagram:hover,.about-socials a:hover{color:var(--teal)}.about-socials{display:flex;align-items:center;gap:0;margin-top:18px;margin-left:-10px}.about-socials a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;height:44px;color:var(--muted)}.about-socials svg{width:23px;height:23px}.about-socials .fo-skool-crop{position:relative;display:block;width:44px;height:24px;overflow:hidden}.about-socials .fo-skool{position:absolute;width:80px;max-width:none;height:auto;left:50%;top:50%;transform:translate(-50%,-50%)}
 @media(max-width:800px){.creator .header-instagram{order:2;margin-left:auto}.creator .nav .menu{order:3;margin-left:8px}.creator .nav #nav-links{order:4}.about-socials{margin-top:18px}}
+
+/* Real stage photos (2026-11-30): hero portrait on the right, three-photo About collage. */
+.portrait-hero{background:#0c0b10}
+.portrait-background img{position:absolute;top:0;right:max(0px,calc((100vw - 1560px)/2));width:min(54vw,760px);height:100%;object-fit:cover;object-position:50% 9%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 16%,#000 88%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 16%,#000 88%,transparent 100%)}
+.portrait-background:after{background:linear-gradient(90deg,#0c0b10 28%,transparent 62%),linear-gradient(0deg,#141118,transparent 22%)}
+.stage-collage{position:relative;margin:0;aspect-ratio:1/.74}
+.stage-collage img{position:absolute;height:auto;border-radius:2px}
+.stage-collage .collage-base{left:0;top:0;width:48%;transform:rotate(-1.5deg)}
+.stage-collage .collage-wide{right:0;top:5%;width:62%;box-shadow:0 0 0 7px var(--bg),0 20px 44px #0009}
+.stage-collage .collage-tall{right:5%;bottom:0;width:31%;transform:rotate(2.5deg);box-shadow:0 0 0 7px var(--bg),0 24px 50px #000b}
+@media(max-width:800px){.portrait-background img{width:min(70vw,560px)}.portrait-background:after{background:linear-gradient(90deg,#0c0b10 22%,#0c0b1000 75%),linear-gradient(0deg,#141118,transparent 22%)}}
+@media(max-width:600px){.portrait-background{height:400px}.portrait-background img{position:static;width:100%;height:100%;object-position:50% 14%;-webkit-mask-image:none;mask-image:none}.portrait-background:after{background:linear-gradient(0deg,#141118,transparent 30%)}}
