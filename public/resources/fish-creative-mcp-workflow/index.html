@@ -128,7 +128,7 @@ Only the character named in each shot speaks. Realistic cinematic lighting, weig
 <script>
 /* CONFIG. YT_URL: paste the tutorial link at publish; every "Watch on YouTube" button uses it and the hero still becomes the YouTube embed. Empty = buttons open the channel.
    DEAL_END: Fish Audio Black Friday (Hans's email, Nov 24 to Dec 4, 2026): the tag hides itself after Dec 4, 23:59 Vancouver time. */
-const YT_URL="";
+const YT_URL="https://youtu.be/7OtMbY6Te_o";
 const DEAL_END=Date.parse("2026-12-05T07:59:00Z");
 if(Date.now()>DEAL_END)document.querySelectorAll(".deal").forEach(e=>e.remove());
 if(YT_URL){document.querySelectorAll(".yt-link").forEach(a=>a.href=YT_URL);const id=(YT_URL.match(/(?:youtu\.be\/|v=)([\w-]{11})/)||[])[1];
