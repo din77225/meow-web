@@ -1,14 +1,14 @@
 {
   "url": "https://miameow.ai",
   "label": "miameow.ai",
-  "checked_at": "2026-09-15T02:35:42",
-  "repo": "/Users/chiainliao/Documents/Mia's AI Agent/projects/website/meow-web",
+  "checked_at": "2026-12-10T22:12:41",
+  "repo": "/home/claude/meow-web",
   "scores": {
-    "safety": 96,
-    "seo": 100,
-    "aeo": 92,
-    "ux": 92,
-    "overall": 95
+    "safety": 88,
+    "seo": 98,
+    "aeo": 31,
+    "ux": 100,
+    "overall": 79
   },
   "items": [
     {
@@ -185,9 +185,9 @@
       "pillar": "safety",
       "key": "precommit",
       "title": "Secret-blocking pre-commit hook installed",
-      "status": "pass",
-      "detail": "/Users/chiainliao/Documents/Mia's AI Agent/projects/website/meow-web/.git/hooks/pre-commit",
-      "fix": "",
+      "status": "warn",
+      "detail": "missing",
+      "fix": "cp \"$WORKSPACE/_tools/pre-commit-hook.sh\" .git/hooks/pre-commit && chmod +x .git/hooks/pre-commit",
       "weight": 1,
       "verify": ""
     },
@@ -196,7 +196,7 @@
       "key": "secrets",
       "title": "No API keys or tokens in build output or tracked source",
       "status": "pass",
-      "detail": "Scanned 87 files across dist, public.",
+      "detail": "Scanned 121 files across public.",
       "fix": "",
       "weight": 4,
       "verify": "grep -rE 'AIza[0-9A-Za-z_-]{35}|sk-[A-Za-z0-9_-]{32,}' dist/"
@@ -205,9 +205,9 @@
       "pillar": "safety",
       "key": "npm-audit",
       "title": "npm audit (production deps): no high or critical advisories",
-      "status": "pass",
-      "detail": "critical 0, high 0, moderate 0, low 1",
-      "fix": "",
+      "status": "fail",
+      "detail": "critical 0, high 2, moderate 0, low 1",
+      "fix": "Run `npm audit fix`; for the rest, bump the parent package or replace it. Dev-only advisories matter less for a static site.",
       "weight": 2,
       "verify": "npm audit --omit=dev"
     },
@@ -246,7 +246,7 @@
       "key": "description",
       "title": "Meta description present, 70 to 160 chars",
       "status": "pass",
-      "detail": "136 chars: Mia Meow shares practical AI workflows for creators: YouTube tutorials, templates and a community fo",
+      "detail": "143 chars: Learn creative AI with Mia Meow: YouTube tutorials on AI video, images, and workflows, plus practica",
       "fix": "",
       "weight": 2,
       "verify": ""
@@ -276,7 +276,7 @@
       "key": "robots-meta",
       "title": "Page is indexable (no noindex)",
       "status": "pass",
-      "detail": "index, follow",
+      "detail": "index,follow",
       "fix": "",
       "weight": 3,
       "verify": ""
@@ -326,7 +326,7 @@
       "key": "viewport",
       "title": "Viewport meta set",
       "status": "pass",
-      "detail": "width=device-width, initial-scale=1.0",
+      "detail": "width=device-width,initial-scale=1",
       "fix": "",
       "weight": 1,
       "verify": ""
@@ -336,7 +336,7 @@
       "key": "favicon",
       "title": "Favicon declared",
       "status": "pass",
-      "detail": "/favicon.svg",
+      "detail": "/creator-site/assets/logo-teal.svg",
       "fix": "",
       "weight": 1,
       "verify": ""
@@ -345,9 +345,9 @@
       "pillar": "seo",
       "key": "alt",
       "title": "Images have alt text",
-      "status": "pass",
-      "detail": "15 img, 0 without alt",
-      "fix": "",
+      "status": "warn",
+      "detail": "32 img, 19 without alt: /creator-site/assets/logo-white.svg, /creator-site/assets/skool-logo.webp, https://i.ytimg.com/vi/7OtMbY6Te_o/hqdefault.jpg, https://i.ytimg.com/vi/530YLTAdUjE/hqdefault.jpg",
+      "fix": "Add descriptive alt text; use alt=\"\" only for decorative images.",
       "weight": 1,
       "verify": ""
     },
@@ -366,7 +366,7 @@
       "key": "sitemap",
       "title": "sitemap.xml present and listed in robots.txt",
       "status": "pass",
-      "detail": "HTTP 200, 3 URLs",
+      "detail": "HTTP 200, 8 URLs",
       "fix": "",
       "weight": 2,
       "verify": ""
@@ -376,7 +376,7 @@
       "key": "links",
       "title": "No broken internal links (sample of home page links)",
       "status": "pass",
-      "detail": "3 internal links checked, all OK.",
+      "detail": "2 internal links checked, all OK.",
       "fix": "",
       "weight": 2,
       "verify": ""
@@ -384,11 +384,31 @@
     {
       "pillar": "aeo",
       "key": "aeo-score",
-      "title": "AEO score (aeo-optimizer rubric): 97/100",
-      "status": "pass",
+      "title": "AEO score (aeo-optimizer rubric): 73/100",
+      "status": "warn",
       "detail": "Full detail in the aeo-optimizer JSON below. Run `/aeo` for the fix plan and content passes.",
       "fix": "",
       "weight": 3,
+      "verify": ""
+    },
+    {
+      "pillar": "aeo",
+      "key": "aeo-search-citation-bots-blocked-claudebot",
+      "title": "Search/citation bots blocked: ClaudeBot",
+      "status": "fail",
+      "detail": "[P0 robots]",
+      "fix": "Friendly fire. These are the bots that let AI cite you. Allow them. Training bots are a separate decision.",
+      "weight": 1,
+      "verify": ""
+    },
+    {
+      "pillar": "aeo",
+      "key": "aeo-only-2-sameas-links",
+      "title": "Only 2 sameAs links",
+      "status": "warn",
+      "detail": "[P2 entity]",
+      "fix": "Add YouTube, Instagram, LinkedIn, Skool/community, Wikidata if any. This is how AI disambiguates the brand.",
+      "weight": 1,
       "verify": ""
     },
     {
@@ -405,9 +425,9 @@
       "pillar": "aeo",
       "key": "ai-crawlers",
       "title": "AI search / citation crawlers allowed in robots.txt",
-      "status": "pass",
-      "detail": "OAI-SearchBot, ClaudeBot, PerplexityBot, Googlebot, Bingbot all allowed.",
-      "fix": "",
+      "status": "fail",
+      "detail": "Blocked: ClaudeBot",
+      "fix": "Allow the search-side bots; decide on training bots separately (see aeo-optimizer/templates/robots-ai-crawlers.txt).",
       "weight": 2,
       "verify": ""
     },
@@ -416,7 +436,7 @@
       "key": "html-weight",
       "title": "HTML document under 150 KB",
       "status": "pass",
-      "detail": "38 KB",
+      "detail": "21 KB",
       "fix": "",
       "weight": 1,
       "verify": ""
@@ -455,9 +475,9 @@
       "pillar": "ux",
       "key": "image-weight",
       "title": "No image over 300 KB on the home page",
-      "status": "warn",
-      "detail": "15 images, 1784 KB total; heavy: 692 KB /profile-fun.jpg",
-      "fix": "Resize to display size, export WebP/AVIF, target under 300 KB each (repo rule from 2026-07-17).",
+      "status": "pass",
+      "detail": "14 images, 439 KB total",
+      "fix": "",
       "weight": 2,
       "verify": ""
     },
@@ -465,189 +485,41 @@
       "pillar": "ux",
       "key": "image-dims",
       "title": "Images declare width/height (CLS)",
-      "status": "warn",
-      "detail": "15 of 15 without dimensions",
-      "fix": "Add width and height attributes (or aspect-ratio CSS) so layout does not shift.",
-      "weight": 1,
-      "verify": ""
-    },
-    {
-      "pillar": "ux",
-      "key": "lh-performance",
-      "title": "Lighthouse performance: 100/100",
       "status": "pass",
-      "detail": "desktop preset, headless Chrome",
-      "fix": "",
-      "weight": 3,
-      "verify": ""
-    },
-    {
-      "pillar": "ux",
-      "key": "lh-accessibility",
-      "title": "Lighthouse accessibility: 93/100",
-      "status": "pass",
-      "detail": "desktop preset, headless Chrome",
-      "fix": "",
-      "weight": 3,
-      "verify": ""
-    },
-    {
-      "pillar": "ux",
-      "key": "lh-best-practices",
-      "title": "Lighthouse best practices: 100/100",
-      "status": "pass",
-      "detail": "desktop preset, headless Chrome",
-      "fix": "",
-      "weight": 2,
-      "verify": ""
-    },
-    {
-      "pillar": "ux",
-      "key": "lh-seo",
-      "title": "Lighthouse SEO: 100/100",
-      "status": "pass",
-      "detail": "desktop preset, headless Chrome",
+      "detail": "0 of 32 without dimensions",
       "fix": "",
       "weight": 1,
       "verify": ""
     },
     {
       "pillar": "ux",
-      "key": "lh-largest-contentful-paint",
-      "title": "LCP: 0.6 s",
-      "status": "pass",
-      "detail": "Largest Contentful Paint",
-      "fix": "",
-      "weight": 1,
-      "verify": ""
-    },
-    {
-      "pillar": "ux",
-      "key": "lh-cumulative-layout-shift",
-      "title": "CLS: 0.001",
-      "status": "pass",
-      "detail": "Cumulative Layout Shift",
-      "fix": "",
-      "weight": 1,
-      "verify": ""
-    },
-    {
-      "pillar": "ux",
-      "key": "lh-total-blocking-time",
-      "title": "TBT: 0 ms",
-      "status": "pass",
-      "detail": "Total Blocking Time",
-      "fix": "",
-      "weight": 1,
-      "verify": ""
-    },
-    {
-      "pillar": "ux",
-      "key": "lh-total-byte-weight",
-      "title": "Total page weight: Total size was 818 KiB",
-      "status": "pass",
-      "detail": "Avoids enormous network payloads",
-      "fix": "",
-      "weight": 1,
-      "verify": ""
-    },
-    {
-      "pillar": "ux",
-      "key": "lh-audit-color-contrast",
-      "title": "Background and foreground colors do not have a sufficient contrast ratio.",
-      "status": "warn",
-      "detail": " Low-contrast text is difficult or impossible for many users to read. Learn how to provide sufficient color contrast.",
-      "fix": "",
-      "weight": 0,
-      "verify": ""
-    },
-    {
-      "pillar": "ux",
-      "key": "lh-audit-heading-order",
-      "title": "Heading elements are not in a sequentially-descending order",
-      "status": "warn",
-      "detail": " Properly ordered headings that do not skip levels convey the semantic structure of the page, making it easier to navigate and understand when using assistive technologies. Learn more about heading order.",
-      "fix": "",
-      "weight": 0,
-      "verify": ""
-    },
-    {
-      "pillar": "ux",
-      "key": "lh-audit-image-redundant-alt",
-      "title": "Image elements have `[alt]` attributes that are redundant text.",
-      "status": "warn",
-      "detail": " Informative elements should aim for short, descriptive alternative text. Alternative text that is exactly the same as the text adjacent to the link or image is potentially confusing for screen reader users, because the t",
-      "fix": "",
-      "weight": 0,
-      "verify": ""
-    },
-    {
-      "pillar": "ux",
-      "key": "lh-audit-label-content-name-mismatch",
-      "title": "Elements with visible text labels do not have matching accessible names.",
-      "status": "warn",
-      "detail": " Visible text labels that do not match the accessible name can result in a confusing experience for screen reader users. Learn more about accessible names.",
-      "fix": "",
-      "weight": 0,
-      "verify": ""
-    },
-    {
-      "pillar": "ux",
-      "key": "lh-audit-unused-javascript",
-      "title": "Reduce unused JavaScript",
-      "status": "warn",
-      "detail": "Est savings of 45 KiB Reduce unused JavaScript and defer loading scripts until they are required to decrease bytes consumed by network activity. Learn how to reduce unused JavaScript.",
-      "fix": "",
-      "weight": 0,
-      "verify": ""
-    },
-    {
-      "pillar": "ux",
-      "key": "lh-audit-modern-image-formats",
-      "title": "Serve images in next-gen formats",
-      "status": "warn",
-      "detail": "Est savings of 1,009 KiB Image formats like WebP and AVIF often provide better compression than PNG or JPEG, which means faster downloads and less data consumption. Learn more about modern image formats.",
-      "fix": "",
-      "weight": 0,
-      "verify": ""
-    },
-    {
-      "pillar": "ux",
-      "key": "lh-audit-render-blocking-insight",
-      "title": "Render blocking requests",
-      "status": "warn",
-      "detail": "Est savings of 120 ms Requests are blocking the page's initial render, which may delay LCP. Deferring or inlining can move these network requests out of the critical path.",
+      "key": "lighthouse",
+      "title": "Lighthouse",
+      "status": "skipped",
+      "detail": "--no-lighthouse",
       "fix": "",
       "weight": 0,
       "verify": ""
     }
   ],
   "repo_info": {
-    "repo": "/Users/chiainliao/Documents/Mia's AI Agent/projects/website/meow-web",
+    "repo": "/home/claude/meow-web",
     "npm_audit": {
       "info": 0,
       "low": 1,
       "moderate": 0,
-      "high": 0,
+      "high": 2,
       "critical": 0,
-      "total": 1
+      "total": 3
     },
     "unused_deps": [],
     "backend_signals": []
   },
-  "lighthouse": {
-    "scores": {
-      "performance": 100,
-      "accessibility": 93,
-      "best-practices": 100,
-      "seo": 100
-    },
-    "fetch_time": "2026-09-15T09:35:32.690Z"
-  },
+  "lighthouse": null,
   "aeo": {
     "url": "https://miameow.ai",
     "brand": "Mia Meow",
-    "audited_at": "2026-09-15T09:35:28+00:00",
+    "audited_at": "2026-12-11T05:12:39+00:00",
     "robots": {
       "found": true,
       "search_bots": [
@@ -663,8 +535,8 @@
         ],
         [
           "ClaudeBot",
-          true,
-          "rules from User-agent: ClaudeBot"
+          false,
+          "Disallow: / under User-agent: ClaudeBot"
         ],
         [
           "Claude-SearchBot",
@@ -710,48 +582,48 @@
       "training_bots": [
         [
           "GPTBot",
-          true,
-          "rules from User-agent: *"
+          false,
+          "Disallow: / under User-agent: GPTBot"
         ],
         [
           "Google-Extended",
-          true,
-          "rules from User-agent: *"
+          false,
+          "Disallow: / under User-agent: Google-Extended"
         ],
         [
           "anthropic-ai",
-          true,
-          "rules from User-agent: *"
+          false,
+          "Disallow: / under User-agent: anthropic-ai"
         ],
         [
           "CCBot",
-          true,
-          "rules from User-agent: *"
+          false,
+          "Disallow: / under User-agent: CCBot"
         ],
         [
           "Applebot-Extended",
-          true,
-          "rules from User-agent: *"
+          false,
+          "Disallow: / under User-agent: Applebot-Extended"
         ],
         [
           "Bytespider",
-          true,
-          "rules from User-agent: *"
+          false,
+          "Disallow: / under User-agent: Bytespider"
         ],
         [
           "meta-externalagent",
-          true,
-          "rules from User-agent: *"
+          false,
+          "Disallow: / under User-agent: meta-externalagent"
         ],
         [
           "Amazonbot",
-          true,
-          "rules from User-agent: *"
+          false,
+          "Disallow: / under User-agent: Amazonbot"
         ],
         [
           "cohere-ai",
-          true,
-          "rules from User-agent: *"
+          false,
+          "Disallow: / under User-agent: cohere-ai"
         ]
       ],
       "sitemap_lines": [
@@ -759,126 +631,157 @@
       ],
       "explicit_groups": [
         "*",
+        "amazonbot",
+        "anthropic-ai",
         "applebot",
+        "applebot-extended",
+        "atlassian-bot",
+        "awariorssbot",
+        "awariosmartbot",
+        "baiduspider",
         "bingbot",
+        "borderxbot",
+        "bytespider",
+        "ccbot",
         "chatgpt-user",
+        "citibotsitecrawler",
         "claude-searchbot",
         "claude-user",
+        "claude-web",
         "claudebot",
+        "cohere-ai",
+        "cotoyogi",
+        "diffbot",
         "duckassistbot",
+        "fishbot",
+        "google-cloudvertexbot",
+        "google-extended",
         "googlebot",
+        "googleother",
+        "gptbot",
+        "icc-crawler",
+        "kimibot",
+        "magpie-crawler",
+        "meta-externalagent",
+        "mistralai-training",
+        "navubot",
         "oai-searchbot",
+        "omgili",
         "perplexity-user",
-        "perplexitybot"
+        "perplexitybot",
+        "petalbot",
+        "qualifiedbot",
+        "semrushbot-swa",
+        "wardbot"
       ]
     },
     "home": {
       "status": 200,
-      "bytes": 38592,
+      "bytes": 21059,
       "title": "Mia Meow | AI Workflows for Creators",
       "lang": "en",
-      "meta_description": "Mia Meow shares practical AI workflows for creators: YouTube tutorials, templates and a community for putting Creative AI into practice.",
+      "meta_description": "Learn creative AI with Mia Meow: YouTube tutorials on AI video, images, and workflows, plus practical prompts, guides, and a creator community.",
       "og_site_name": "Mia Meow",
       "meta_author": "Mia Meow",
       "canonical": "https://miameow.ai/",
       "modified_signal": "",
       "rss_linked": false,
-      "word_count": 376,
+      "word_count": 491,
       "headings": [
         [
           "h1",
-          "AI in practice."
+          "Creative AI in practice."
+        ],
+        [
+          "h2",
+          "Watch the tutorials."
         ],
         [
           "h3",
-          "I Made an AI Short Film Just By Chatting | OpenArt Director"
+          "Fix AI Acting Before You Pay for the Video | Seedance 2.5 x Fish Creative MCP"
         ],
         [
-          "h2",
-          "uploads"
+          "h3",
+          "The Hidden 5-Part Camera Formula in Seedance 2.5"
         ],
         [
-          "h4",
+          "h3",
+          "How to Turn CCTV Footage Into a Movie Scene with AI"
+        ],
+        [
+          "h3",
+          "Create Professional Motion Graphics in Minutes (No Skills Needed)"
+        ],
+        [
+          "h3",
+          "GPT Image 2.5 vs Nano Banana 2.1: Which Should You Use?"
+        ],
+        [
+          "h3",
+          "Control Who Talks and Where the Camera Goes | Blender + Seedance 2.5"
+        ],
+        [
+          "h3",
+          "I Made an AI Short Film in One Day Just By Chatting"
+        ],
+        [
+          "h3",
           "Stop Hiring Agencies - Make Ads Like This Instead"
         ],
         [
-          "h4",
-          "How to Put Yourself Into ANY AI World With This New VFX Workflow"
-        ],
-        [
-          "h4",
-          "This AI Combo Changed How I Make Ads (GPT Image 2 + Seedance 2.0)"
-        ],
-        [
-          "h4",
-          "Script to Viral in One Prompt | Agent Opus Changes Everything"
-        ],
-        [
-          "h4",
+          "h3",
           "Master Seedance 2.0 in Minutes!"
         ],
         [
-          "h4",
-          "Build Your Own AI Film Set with One Image"
-        ],
-        [
-          "h4",
+          "h3",
           "Complete Storyboard Generation in Minutes (No Drawing Skills Needed)"
         ],
         [
-          "h4",
-          "AI Generated UGC Commercials That Actually Convert"
+          "h3",
+          "See the full channel."
         ],
         [
           "h2",
-          "the seedance 2.0 prompt playbook."
+          "Brands I’ve worked with"
         ],
         [
           "h2",
-          "the method"
+          "Prompts and guides."
         ],
         [
           "h2",
-          "the community"
+          "Make your first AI video."
         ],
         [
           "h2",
-          "newsletter"
+          "Hi, I’m Mia."
         ],
         [
           "h2",
-          "Mia Meow"
+          "Join the creator community."
         ],
         [
-          "h4",
-          "explore"
+          "h2",
+          "Find your next AI tutorial."
         ]
       ],
       "h1_count": 1,
-      "subheading_count": 7,
-      "first_paragraph": "AI workflows and creative systems for creators who want to put things into practical use. New videos when there is something worth sharing.",
-      "numbers_found": 11,
+      "subheading_count": 18,
+      "first_paragraph": "I’m Mia. I make YouTube tutorials on AI video and images. Follow along with the prompts and step-by-step workflows I use in my own projects.",
+      "numbers_found": 21,
       "dates_found": 0,
       "jsonld_types": [
-        "WebSite",
         "Person",
-        "Organization",
+        "WebSite",
         "WebPage"
       ],
       "jsonld_entity_names": [
-        "Mia Meow",
         "Mia Meow",
         "Mia Meow"
       ],
       "jsonld_sameas": [
         "https://www.youtube.com/@miameowai",
-        "https://www.instagram.com/miameowai/",
-        "https://www.tiktok.com/@miameowai",
-        "https://www.skool.com/ai-creator-labs-2150",
-        "https://www.youtube.com/@miameowai",
-        "https://www.instagram.com/miameowai/",
-        "https://www.tiktok.com/@miameowai",
-        "https://www.skool.com/ai-creator-labs-2150"
+        "https://www.instagram.com/miameowai/"
       ],
       "jsonld_has_dateModified": true,
       "jsonld_parse_errors": 0
@@ -887,7 +790,7 @@
       "url": "https://miameow.ai/sitemap.xml",
       "status": 200,
       "listed_in_robots": true,
-      "url_count": 3,
+      "url_count": 8,
       "has_lastmod": true
     },
     "info": {
@@ -901,8 +804,20 @@
       },
       "indexnow_mentioned_in_robots": false
     },
-    "aeo_score": 97,
+    "aeo_score": 73,
     "fixes": [
+      {
+        "priority": "P0",
+        "area": "robots",
+        "issue": "Search/citation bots blocked: ClaudeBot",
+        "fix": "Friendly fire. These are the bots that let AI cite you. Allow them. Training bots are a separate decision."
+      },
+      {
+        "priority": "P2",
+        "area": "entity",
+        "issue": "Only 2 sameAs links",
+        "fix": "Add YouTube, Instagram, LinkedIn, Skool/community, Wikidata if any. This is how AI disambiguates the brand."
+      },
       {
         "priority": "P2",
         "area": "evidence",
@@ -912,25 +827,23 @@
     ]
   },
   "counts": {
-    "pass": 46,
-    "warn": 11,
-    "fail": 0,
+    "pass": 35,
+    "warn": 6,
+    "fail": 3,
     "manual": 0,
     "info": 4,
-    "skipped": 0
+    "skipped": 1
   },
   "delta": {
-    "previous_date": "2026-09-15",
-    "overall": 1,
+    "previous_date": "2026-12-10",
+    "overall": -17,
     "pillars": {
       "safety": 0,
       "seo": 0,
-      "aeo": 0,
-      "ux": 2
+      "aeo": -69,
+      "ux": 0
     },
-    "fixed": [
-      "Total page weight: Total size was 818 KiB"
-    ],
+    "fixed": [],
     "regressed": []
   }
 }
