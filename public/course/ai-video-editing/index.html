@@ -69,6 +69,16 @@ video,img{display:block;max-width:100%}
 .brands:hover .belt{animation-play-state:paused}
 @keyframes belt{to{transform:translateX(-50%)}}
 
+
+/* the same clip, before and after */
+.shift{padding-bottom:0}
+.shift .head{text-align:center}.shift .head p{margin:22px auto 0;font-size:clamp(18px,1.6vw,20px);max-width:46ch}
+.ba{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr) minmax(0,300px);gap:clamp(24px,4vw,56px);align-items:center;margin-top:52px}
+.ba figure{margin:0}.ba video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:16px;background:var(--ink3)}
+.ba figcaption{margin-top:14px;font:600 18px/1.4 Inter;text-align:center}
+.say{text-align:center}.say p{margin:0 auto 18px;font-weight:600}
+.say q{display:block;quotes:none;font:italic 400 clamp(24px,2.5vw,32px)/1.25 Playfair,Georgia,serif;color:var(--lav);padding:16px 0;border-top:1px solid var(--line);text-wrap:balance}.say q:last-child{border-bottom:1px solid var(--line)}
+@media(max-width:860px){.ba{grid-template-columns:1fr 1fr;gap:32px 14px;margin-top:36px}.ba .say{grid-column:1/-1;grid-row:2}.ba figcaption{font-size:16px}}
 /* learn */
 .learn .head{display:grid;grid-template-columns:1fr 1fr;gap:24px 64px;align-items:end;margin-bottom:56px}
 .lessons{list-style:none;padding:0;border-bottom:1px solid var(--line)}
@@ -208,6 +218,15 @@ details p{color:var(--cbody);padding-bottom:22px}
 
 <section class="brands" aria-labelledby="bh"><h2 id="bh">Brands I’ve worked with</h2><div class="belt"><ul><li><img src="media/brands/openart.webp" alt="OpenArt"></li><li><img src="media/brands/artlist.svg" alt="Artlist"></li><li><img src="media/brands/heygen.svg" alt="HeyGen"></li><li><img src="media/brands/lovart.svg" alt="Lovart"></li><li><img src="media/brands/agent-opus.svg" alt="Agent Opus"></li><li><img src="media/brands/envato.svg" alt="Envato"></li><li><img src="media/brands/dzine.svg" alt="Dzine"></li><li><img src="media/brands/fish-audio.png" alt=""><span>Fish Audio</span></li><li><img src="media/brands/tripo.png" alt=""><span>Tripo Studio</span></li><li><img src="media/brands/3d-ai-studio.png" alt=""><span>3D AI Studio</span></li></ul><ul aria-hidden="true"><li><img src="media/brands/openart.webp" alt=""></li><li><img src="media/brands/artlist.svg" alt=""></li><li><img src="media/brands/heygen.svg" alt=""></li><li><img src="media/brands/lovart.svg" alt=""></li><li><img src="media/brands/agent-opus.svg" alt=""></li><li><img src="media/brands/envato.svg" alt=""></li><li><img src="media/brands/dzine.svg" alt=""></li><li><img src="media/brands/fish-audio.png" alt=""><span>Fish Audio</span></li><li><img src="media/brands/tripo.png" alt=""><span>Tripo Studio</span></li><li><img src="media/brands/3d-ai-studio.png" alt=""><span>3D AI Studio</span></li></ul></div></section>
 
+<section class="shift"><div class="w">
+ <div class="head"><h2>Same clip. <i>Before and after.</i></h2><p class="soft">You can already picture how you want your video to look. In this course, you learn how to say it, so your AI can edit it.</p></div>
+ <div class="ba">
+  <figure><video class="pair" src="media/v12/before.mp4" poster="media/v12/before.jpg" muted loop playsinline preload="metadata" aria-label="The raw clip: Mia talking in her room"></video><figcaption>Your clip</figcaption></figure>
+  <div class="say"><p>What you type</p><q>Make it look like cut-out paper.</q><q>Put the big words above my head.</q><q>Keep everything off my face.</q></div>
+  <figure><video class="pair" src="media/v12/look-collage.mp4" poster="media/v12/after.jpg" muted loop playsinline preload="metadata" aria-label="The same clip as a finished Reel, with paper cut-outs and big words"></video><figcaption>Your finished Reel</figcaption></figure>
+ </div>
+</div></section>
+
 <section class="learn" id="learn"><div class="w">
  <div class="head"><h2>What you'll learn <i>in the course.</i></h2><p class="soft">One video, from your raw clip to a finished Reel. Watch me do it live on January 7, or follow the recording at your own speed.</p></div>
  <ol class="lessons">
@@ -222,12 +241,12 @@ details p{color:var(--cbody);padding-bottom:22px}
 <section class="looks"><div class="w"><h2>Pick a look, <i>then make it yours.</i></h2>
  <p class="soft" style="margin-top:20px">A style kit tells the AI what to do with each kind of line: a number, a list, a question, the ending. These are samples from my own kits.</p></div>
  <div class="rail" tabindex="0" aria-label="Style kit samples, scroll sideways">
-  <figure><video data-src="media/v12/look-collage.mp4" muted loop playsinline></video><figcaption>Paper collage<span>Cut-out words that land on the beat</span></figcaption></figure>
   <figure><video data-src="media/v12/look-redline.mp4" muted loop playsinline></video><figcaption>Redline<span>Bold, for strong hooks</span></figcaption></figure>
   <figure><video data-src="media/v12/look-quiet.mp4" muted loop playsinline></video><figcaption>Quiet<span>Calm, one word at a time</span></figcaption></figure>
   <figure><video data-src="media/v12/look-holo.mp4" muted loop playsinline></video><figcaption>Holo<span>For tools and tech</span></figcaption></figure>
   <figure><video data-src="media/v12/look-matchday.mp4" muted loop playsinline></video><figcaption>Matchday<span>Like a sports show</span></figcaption></figure>
   <figure><video data-src="media/v12/look-archive.mp4" muted loop playsinline></video><figcaption>Archive<span>Old photos, for a story</span></figcaption></figure>
+  <figure><video data-src="media/v12/look-collage.mp4" muted loop playsinline></video><figcaption>Paper collage<span>Cut-out words that land on the beat</span></figcaption></figure>
   <figure><video data-src="media/v12/look-doodle.mp4" muted loop playsinline></video><figcaption>Doodle<span>Hand-drawn lines around you</span></figcaption></figure>
   <figure><video data-src="media/v12/look-glow.mp4" muted loop playsinline></video><figcaption>Glow studio<span>Soft light, big words behind your head</span></figcaption></figure>
  </div>
@@ -294,7 +313,7 @@ details p{color:var(--cbody);padding-bottom:22px}
  snd.onclick=function(){if(!loud){loud=true;vsl.muted=false;vsl.currentTime=0;play(vsl);snd.textContent='Sound off'}else quiet()};
  // only play what is on screen
  var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){if(v.dataset.src&&!v.src)v.src=v.dataset.src;if(!calm)play(v)}else v.pause()})},{threshold:.25});
- io.observe(vsl);document.querySelectorAll('.rail video').forEach(function(v){io.observe(v);if(calm)v.controls=true});
+ io.observe(vsl);var pr=[].slice.call(document.querySelectorAll('.pair'));pr.forEach(function(v){io.observe(v);if(calm)v.controls=true});pr[0].addEventListener('timeupdate',function(){if(Math.abs(pr[0].currentTime-pr[1].currentTime)>.15&&!pr[1].seeking)pr[1].currentTime=pr[0].currentTime});document.querySelectorAll('.rail video').forEach(function(v){io.observe(v);if(calm)v.controls=true});
  // phone: the join bar shows after the hero and hides at the price
  var st=$('stick'),h=document.querySelector('.hero'),j=$('join');
  function bars(){var y=innerHeight,a=h.getBoundingClientRect().bottom<y*.4,b=j.getBoundingClientRect();st.classList.toggle('on',a&&!(b.top<y*.8&&b.bottom>0))}
