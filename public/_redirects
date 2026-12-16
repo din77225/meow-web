@@ -17,3 +17,7 @@
 /resources/fish-creative-mcp-workflow/clips/airlock-preview.mp4 /resources/fish-creative-mcp-workflow/ 301
 /resources/fish-creative-mcp-workflow/assets/Inter.ttf /resources/_shared/fonts/Inter.woff2 301
 /resources/fish-creative-mcp-workflow/assets/Gilroy.woff /resources/_shared/fonts/Gilroy.woff2 301
+
+# Course pages live under /course/ (2026-12-16)
+/ai-video-editing /course/ai-video-editing/ 301
+/ai-video-editing/* /course/ai-video-editing/:splat 301
