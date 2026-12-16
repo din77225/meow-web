@@ -102,3 +102,7 @@ conversational. See root `USER.md` / `SOUL.md`.
 - Pre-ship checklist history: `site-check/` (from `_skills/website-check/`).
 - Cross-session memory: auto-memory `reference_mia_links_page`.
 - Universal rules / voice: workspace root `CLAUDE.md`, `USER.md`, `SOUL.md`.
+
+## Course pages live under /course/ (Mia, 2026-12-16)
+
+Every new course sales page goes at `public/course/<course-name>/`, so the address is `miameow.ai/course/<course-name>/`. `/course/` itself is kept free for a main page that lists all courses. If a course page moves, add a 301 in `public/_redirects`. The older `/ai-video-course/` and `/ai-marketing-course/` stay where they are until Mia asks to move them.
