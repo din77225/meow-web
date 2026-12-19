@@ -183,6 +183,24 @@ details p{color:var(--cbody);padding-bottom:22px}
 @media(max-width:860px){.get .look{grid-template-columns:1fr;padding:26px}.gets{grid-template-columns:1fr 1fr}.get .all{width:124%}}
 @media(max-width:520px){.gets{grid-template-columns:1fr;gap:44px}.get .all{width:132%;margin-block:26px 44px}.proof{gap:10px;flex-wrap:nowrap}.proof a{gap:7px}.proof a+a{padding-left:10px}.proof .me{width:34px;height:34px}.proof b{font-size:15px;white-space:nowrap}.proof small{font-size:11px;white-space:nowrap}.proof small svg{width:13px;height:13px}.proof .fo-skool{width:36px;height:18px}.proof .fo-skool img{width:72px;height:38px}.when{grid-template-columns:1fr;gap:0}.when dd{margin-bottom:10px}.facts{gap:28px}.top a.join{font-size:14px}.belt li{padding-inline:24px;font-size:16px}.belt img{height:24px}.belt img[src$="openart.webp"]{height:40px}.fo-legal span+span{display:none}.pics img:nth-child(n+2){height:150px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.belt{animation:none;width:auto}.belt ul{flex-wrap:wrap;justify-content:center;flex:1}.belt ul+ul{display:none}*{transition:none!important}}
+#student-reviews:not(:target){display:none}
+#student-reviews{background:var(--ink2);padding-block:clamp(40px,5vw,78px);border-bottom:1px solid var(--line)}
+#student-reviews .w{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:32px}
+#student-reviews h2{font-size:clamp(34px,4.3vw,56px)}
+#student-reviews h2 i{display:inline-block}
+#student-reviews .over{color:var(--teal);font:600 11px/1.5 Inter;letter-spacing:.15em;text-transform:uppercase;margin-bottom:14px}
+#student-reviews nav{display:flex;gap:8px}
+#student-reviews button{border:1px solid #ffffff55;border-radius:50%;width:42px;height:42px;background:transparent;color:white;cursor:pointer;font:22px Arial}
+#student-reviews button:hover{background:var(--lav);color:var(--ink)}
+#student-reviews .row{--card:min(360px,84vw);display:flex;gap:20px;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x mandatory;padding-inline:calc((100% - var(--card))/2)}
+#student-reviews figure{scroll-snap-align:center;flex:0 0 var(--card);background:var(--cream);color:var(--cink);border-radius:18px;padding:28px;display:flex;flex-direction:column}
+#student-reviews figure b{color:var(--purple);font:900 78px/.93 Georgia;height:43px}
+#student-reviews blockquote{font:500 18px/1.48 Inter;letter-spacing:-.018em;margin:5px 0 24px;text-wrap:pretty}
+#student-reviews figcaption{display:flex;align-items:center;gap:14px;border-top:1px solid var(--cline);padding-top:19px;margin-top:auto}
+#student-reviews figcaption .headshot{width:70px;aspect-ratio:1;background-image:url('review-portraits.jpg');background-size:200% 200%;flex:none;border-radius:50%}
+#student-reviews figcaption strong{font:900 21px/1.25 Gilroy;display:block}
+#student-reviews figcaption span{color:var(--purple2);font:600 14px/1.45 Inter;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:700px){#student-reviews .w{flex-wrap:wrap;margin-bottom:20px}#student-reviews figure{padding:21px}#student-reviews blockquote{font-size:17px}#student-reviews figcaption .headshot{width:58px}#student-reviews .row{gap:12px}}
 </style></head><body>
 
 <header class="w top"><a class="brand" href="https://miameow.ai"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 140" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -227,6 +245,33 @@ details p{color:var(--cbody);padding-bottom:22px}
  </div>
 </div></section>
 
+<section id="student-reviews" aria-labelledby="review-title"><div class="w">
+<div><div class="over">Past Workshops</div><h2 id="review-title">How your review <i>could look</i></h2></div>
+<nav aria-label="Reviews"><button aria-label="Previous review">←</button><button aria-label="Pause rotation">Ⅱ</button><button aria-label="Next review">→</button></nav></div>
+<div class="row"><figure><b aria-hidden="true">“</b><blockquote>I used to type out the same answer every time a bride asked how to prep for a trial. That became my first avatar video.</blockquote><figcaption><div class="headshot" aria-hidden="true" style="background-position:0% 0%"></div><div><strong>Lena Park</strong><span>Peony Lane Makeup Co. ↗</span></div></figcaption></figure><figure><b aria-hidden="true">“</b><blockquote>I brought a listing description to class. Mia showed me how to turn it into a script that actually sounded like me showing someone around the house.</blockquote><figcaption><div class="headshot" aria-hidden="true" style="background-position:100% 0%"></div><div><strong>Miles Bennett</strong><span>West Fern Realty ↗</span></div></figcaption></figure><figure><b aria-hidden="true">“</b><blockquote>I thought I needed a studio. Seeing where Mia put her phone and how she used the window light helped me film right in my pottery shop.</blockquote><figcaption><div class="headshot" aria-hidden="true" style="background-position:0% 100%"></div><div><strong>Anika Shah</strong><span>Juniper Clay Studio ↗</span></div></figcaption></figure><figure><b aria-hidden="true">“</b><blockquote>My first take sounded way too formal. We changed a few lines and tried it again. I’m keeping that second script for my next flower care video.</blockquote><figcaption><div class="headshot" aria-hidden="true" style="background-position:100% 100%"></div><div><strong>Sophie Reed</strong><span>Little Finch Florals ↗</span></div></figcaption></figure></div></section>
+<script>
+(()=>{
+const root=document.getElementById('student-reviews'),row=root.querySelector('.row'),[prev,toggle,next]=root.querySelectorAll('button'),originals=[...row.children],n=originals.length;
+for(const before of [true,false]){
+ const copies=originals.map(x=>{const c=x.cloneNode(true);c.setAttribute('aria-hidden','true');return c});
+ before?row.prepend(...copies):row.append(...copies)
+}
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let playing=!reduced,tid,hover=false;
+const step=()=>row.children[1].offsetLeft-row.children[0].offsetLeft;
+const go=i=>row.scrollTo({left:step()*i,behavior:'instant'});
+function init(){if(root.matches(':target'))go(n+(innerWidth>900?1:0))}
+init();window.addEventListener('hashchange',init);
+row.onscroll=()=>{clearTimeout(tid);tid=setTimeout(()=>{let i=Math.round(row.scrollLeft/step());if(i<n||i>=2*n)go(n+i%n)},180)};
+const shift=d=>row.scrollBy({left:d*step(),behavior:reduced?'instant':'smooth'});
+function state(on){playing=on;toggle.textContent=on?'Ⅱ':'▷';toggle.setAttribute('aria-label',on?'Pause rotation':'Play rotation')}
+state(playing);
+prev.onclick=()=>{state(false);shift(-1)};next.onclick=()=>{state(false);shift(1)};
+toggle.onclick=()=>state(!playing);row.onpointerdown=()=>state(false);
+row.onmouseenter=()=>hover=true;row.onmouseleave=()=>hover=false;
+setInterval(()=>{if(root.matches(':target')&&playing&&!hover&&!document.hidden)shift(-1)},6000);
+})();
+</script>
 <section class="learn" id="learn"><div class="w">
  <div class="head"><h2>What you'll learn <i>in the course.</i></h2><p class="soft">One video, from your raw clip to a finished Reel. Watch me do it live on January 7, or follow the recording at your own speed.</p></div>
  <ol class="lessons">
