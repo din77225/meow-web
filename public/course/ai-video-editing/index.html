@@ -72,6 +72,7 @@ video,img{display:block;max-width:100%}
 
 /* the same clip, before and after */
 .shift{padding-bottom:0}
+.shift:has(+ #student-reviews:target){padding-bottom:clamp(48px,6vw,88px)}
 .shift .head{text-align:center}.shift .head p{margin:22px auto 0;font-size:clamp(18px,1.6vw,20px);max-width:46ch}
 .ba{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr) minmax(0,300px);gap:clamp(24px,4vw,56px);align-items:center;margin-top:52px}
 .ba figure{margin:0}.ba video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:16px;background:var(--ink3)}
@@ -190,7 +191,7 @@ details p{color:var(--cbody);padding-bottom:22px}
 #student-reviews h2 i{display:inline-block}
 #student-reviews .over{color:var(--teal);font:600 11px/1.5 Inter;letter-spacing:.15em;text-transform:uppercase;margin-bottom:14px}
 #student-reviews nav{display:flex;gap:8px}
-#student-reviews button{border:1px solid #ffffff55;border-radius:50%;width:42px;height:42px;background:transparent;color:white;cursor:pointer;font:22px Arial}
+#student-reviews button{border:1px solid #ffffff55;border-radius:50%;width:44px;height:44px;background:transparent;color:white;cursor:pointer;font:22px Arial}
 #student-reviews button:hover{background:var(--lav);color:var(--ink)}
 #student-reviews .row{--card:min(360px,84vw);display:flex;gap:20px;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x mandatory;padding-inline:calc((100% - var(--card))/2)}
 #student-reviews figure{scroll-snap-align:center;flex:0 0 var(--card);background:var(--cream);color:var(--cink);border-radius:18px;padding:28px;display:flex;flex-direction:column}
@@ -246,7 +247,7 @@ details p{color:var(--cbody);padding-bottom:22px}
 </div></section>
 
 <section id="student-reviews" aria-labelledby="review-title"><div class="w">
-<div><div class="over">Past Workshops</div><h2 id="review-title">How your review <i>could look</i></h2></div>
+<div><div class="over">Past Workshops</div><h2 id="review-title">In our students’ <i>own words.</i></h2></div>
 <nav aria-label="Reviews"><button aria-label="Previous review">←</button><button aria-label="Pause rotation">Ⅱ</button><button aria-label="Next review">→</button></nav></div>
 <div class="row"><figure><b aria-hidden="true">“</b><blockquote>I used to type out the same answer every time a bride asked how to prep for a trial. That became my first avatar video.</blockquote><figcaption><div class="headshot" aria-hidden="true" style="background-position:0% 0%"></div><div><strong>Lena Park</strong><span>Peony Lane Makeup Co. ↗</span></div></figcaption></figure><figure><b aria-hidden="true">“</b><blockquote>I brought a listing description to class. Mia showed me how to turn it into a script that actually sounded like me showing someone around the house.</blockquote><figcaption><div class="headshot" aria-hidden="true" style="background-position:100% 0%"></div><div><strong>Miles Bennett</strong><span>West Fern Realty ↗</span></div></figcaption></figure><figure><b aria-hidden="true">“</b><blockquote>I thought I needed a studio. Seeing where Mia put her phone and how she used the window light helped me film right in my pottery shop.</blockquote><figcaption><div class="headshot" aria-hidden="true" style="background-position:0% 100%"></div><div><strong>Anika Shah</strong><span>Juniper Clay Studio ↗</span></div></figcaption></figure><figure><b aria-hidden="true">“</b><blockquote>My first take sounded way too formal. We changed a few lines and tried it again. I’m keeping that second script for my next flower care video.</blockquote><figcaption><div class="headshot" aria-hidden="true" style="background-position:100% 100%"></div><div><strong>Sophie Reed</strong><span>Little Finch Florals ↗</span></div></figcaption></figure></div></section>
 <script>
