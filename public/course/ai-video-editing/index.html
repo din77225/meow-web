@@ -181,8 +181,7 @@ details p{color:var(--cbody);padding-bottom:22px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.belt{animation:none;width:auto}.belt ul{flex-wrap:wrap;justify-content:center;flex:1}.belt ul+ul{display:none}*{transition:none!important}}
 @media(max-width:860px){.why ul{grid-template-columns:1fr;gap:26px;margin-top:36px}.want{margin-top:40px}.get .g{grid-template-columns:minmax(0,1fr)}.side{position:static}.side .all{width:108%;margin:28px 0 0 -4%}.list h3:first-child{margin-top:0}}
 @media(max-width:520px){.in{grid-template-columns:1fr;gap:18px}}
-.shift:has(+ #student-reviews:target){padding-bottom:clamp(48px,6vw,88px)}
-#student-reviews:not(:target){display:none}
+.shift:has(+ #student-reviews){padding-bottom:clamp(48px,6vw,88px)}
 #student-reviews{background:var(--ink2);padding-block:clamp(40px,5vw,78px);border-bottom:1px solid var(--line)}
 #student-reviews .w{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:32px}
 #student-reviews h2{font-size:clamp(34px,4.3vw,56px)}
@@ -196,10 +195,15 @@ details p{color:var(--cbody);padding-bottom:22px}
 #student-reviews figure b{color:var(--purple);font:900 78px/.93 Georgia;height:43px}
 #student-reviews blockquote{font:500 18px/1.48 Inter;letter-spacing:-.018em;margin:5px 0 24px;text-wrap:pretty}
 #student-reviews figcaption{display:flex;align-items:center;gap:14px;border-top:1px solid var(--cline);padding-top:19px;margin-top:auto}
-#student-reviews figcaption .headshot{width:70px;aspect-ratio:1;background-image:url('review-portraits.jpg');background-size:200% 200%;flex:none;border-radius:50%}
+#student-reviews figcaption .headshot{width:70px;height:70px;object-fit:cover;flex:none;border-radius:50%}
 #student-reviews figcaption strong{font:900 21px/1.25 Gilroy;display:block}
-#student-reviews figcaption span{color:var(--purple2);font:600 14px/1.45 Inter;text-decoration:underline;text-underline-offset:3px}
-@media(max-width:700px){#student-reviews .w{flex-wrap:wrap;margin-bottom:20px}#student-reviews figure{padding:21px}#student-reviews blockquote{font-size:17px}#student-reviews figcaption .headshot{width:58px}#student-reviews .row{gap:12px}}
+#student-reviews figcaption a{color:var(--purple2);font:600 14px/1.45 Inter;text-decoration:underline;text-underline-offset:3px}
+/* one or two reviews: plain cards, no carousel. The carousel comes back by itself at three */
+#student-reviews:not(:has(figure:nth-child(3))) nav{display:none}
+#student-reviews .row:not(:has(figure:nth-child(3))){width:min(1120px,100% - 44px);margin-inline:auto;padding-inline:0;overflow:visible}
+#student-reviews .row:not(:has(figure:nth-child(3))) figure{flex:1 1 0;max-width:820px}
+#student-reviews .row:not(:has(figure:nth-child(2))) blockquote{font-size:clamp(18px,2vw,23px)}
+@media(max-width:700px){#student-reviews .row:not(:has(figure:nth-child(3))){flex-direction:column}#student-reviews .w{flex-wrap:wrap;margin-bottom:20px}#student-reviews figure{padding:21px}#student-reviews blockquote{font-size:17px}#student-reviews figcaption .headshot{width:58px;height:58px}#student-reviews .row{gap:12px}}
 </style></head><body>
 
 <header class="w top"><a class="brand" href="https://miameow.ai"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 140" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -256,10 +260,11 @@ details p{color:var(--cbody);padding-bottom:22px}
 <section id="student-reviews" aria-labelledby="review-title"><div class="w">
 <div><div class="over">Past Workshops</div><h2 id="review-title">In our students’ <i>own words.</i></h2></div>
 <nav aria-label="Reviews"><button aria-label="Previous review">←</button><button aria-label="Pause rotation">Ⅱ</button><button aria-label="Next review">→</button></nav></div>
-<div class="row"><figure><b aria-hidden="true">“</b><blockquote>I used to type out the same answer every time a bride asked how to prep for a trial. That became my first avatar video.</blockquote><figcaption><div class="headshot" aria-hidden="true" style="background-position:0% 0%"></div><div><strong>Lena Park</strong><span>Peony Lane Makeup Co. ↗</span></div></figcaption></figure><figure><b aria-hidden="true">“</b><blockquote>I brought a listing description to class. Mia showed me how to turn it into a script that actually sounded like me showing someone around the house.</blockquote><figcaption><div class="headshot" aria-hidden="true" style="background-position:100% 0%"></div><div><strong>Miles Bennett</strong><span>West Fern Realty ↗</span></div></figcaption></figure><figure><b aria-hidden="true">“</b><blockquote>I thought I needed a studio. Seeing where Mia put her phone and how she used the window light helped me film right in my pottery shop.</blockquote><figcaption><div class="headshot" aria-hidden="true" style="background-position:0% 100%"></div><div><strong>Anika Shah</strong><span>Juniper Clay Studio ↗</span></div></figcaption></figure><figure><b aria-hidden="true">“</b><blockquote>My first take sounded way too formal. We changed a few lines and tried it again. I’m keeping that second script for my next flower care video.</blockquote><figcaption><div class="headshot" aria-hidden="true" style="background-position:100% 100%"></div><div><strong>Sophie Reed</strong><span>Little Finch Florals ↗</span></div></figcaption></figure></div></section>
+<div class="row"><figure><b aria-hidden="true">“</b><blockquote>Mia is a creative and talented AI video creator and editor. It’s clear that she has been putting hundreds of hours into every single detail about it. The result she manages to make is astonishing. Loved the workshop and the insights I got from her.</blockquote><figcaption><img class="headshot" src="media/reviews/vinicius.webp" alt="Vinícius Leandrini Magalhães" width="70" height="70" loading="lazy"><div><strong>Vinícius Leandrini Magalhães</strong><a href="https://www.studioyellow.xyz/" target="_blank" rel="noopener">Studio Yellow ↗</a></div></figcaption></figure></div></section>
 <script>
 (()=>{
 const root=document.getElementById('student-reviews'),row=root.querySelector('.row'),[prev,toggle,next]=root.querySelectorAll('button'),originals=[...row.children],n=originals.length;
+if(n<3)return;
 for(const before of [true,false]){
  const copies=originals.map(x=>{const c=x.cloneNode(true);c.setAttribute('aria-hidden','true');return c});
  before?row.prepend(...copies):row.append(...copies)
@@ -268,7 +273,7 @@ const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 let playing=!reduced,tid,hover=false;
 const step=()=>row.children[1].offsetLeft-row.children[0].offsetLeft;
 const go=i=>row.scrollTo({left:step()*i,behavior:'instant'});
-function init(){if(root.matches(':target'))go(n+(innerWidth>900?1:0))}
+function init(){go(n+(innerWidth>900?1:0))}
 init();window.addEventListener('hashchange',init);
 row.onscroll=()=>{clearTimeout(tid);tid=setTimeout(()=>{let i=Math.round(row.scrollLeft/step());if(i<n||i>=2*n)go(n+i%n)},180)};
 const shift=d=>row.scrollBy({left:d*step(),behavior:reduced?'instant':'smooth'});
@@ -277,7 +282,7 @@ state(playing);
 prev.onclick=()=>{state(false);shift(-1)};next.onclick=()=>{state(false);shift(1)};
 toggle.onclick=()=>state(!playing);row.onpointerdown=()=>state(false);
 row.onmouseenter=()=>hover=true;row.onmouseleave=()=>hover=false;
-setInterval(()=>{if(root.matches(':target')&&playing&&!hover&&!document.hidden)shift(-1)},6000);
+setInterval(()=>{if(playing&&!hover&&!document.hidden)shift(-1)},6000);
 })();
 </script>
 
