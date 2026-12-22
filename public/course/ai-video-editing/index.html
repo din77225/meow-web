@@ -129,7 +129,7 @@ video,img{display:block;max-width:100%}
 .amt{font:900 clamp(84px,12vw,148px)/.9 Gilroy;letter-spacing:-.055em}
 .amt small{font:600 20px Inter;letter-spacing:0;margin-left:10px}
 .pay{margin:30px 0 0;max-width:420px;display:grid}.pay .lic{margin:14px 0 0;font-size:14px;line-height:1.55;max-width:42ch;opacity:.88}.pay .lic a{color:inherit;text-decoration:underline;text-underline-offset:3px;padding:2px 0}.fo-legal-links{display:flex;gap:18px;flex-wrap:wrap}.fo-legal-links a{color:inherit}
-.price .btn{background:var(--cream);color:var(--cink)}.price .btn:hover{background:#fff}
+.price .btn{background:var(--cream);color:var(--cink)}.price .btn:hover{background:#fff}.price .plan{margin:12px 0 0;display:grid}.price .plan[hidden]{display:none}.price .plan .btn{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}.price .plan .btn:hover{background:rgba(255,255,255,.12)}.price .plan p{margin:10px 0 0;font-size:14px;line-height:1.55}
 
 /* guarantee */
 .sure{background:var(--ink2)}
@@ -335,7 +335,7 @@ setInterval(()=>{if(root.matches(':target')&&playing&&!hover&&!document.hidden)s
  <div><h2>Join the <i>course.</i></h2>
  <p>Everything on the list above: the course, the brand lesson, the tools and <span data-yeb="both">both bonuses</span>.</p><p>You also get a place in my Skool community, so you can ask me when you're stuck.</p><p data-yeb="note"><b>Year-end bonus:</b> join by December 31, 12 pm Vancouver time, and the AI Avatar course is included.</p></div>
  <div><div class="amt">$297<small>USD</small></div>
- <div class="pay"><a class="btn" href="https://buy.stripe.com/8x228t444eJ0cS55Lo53O06" target="_blank" rel="noopener">Join the course</a><p class="lic">You can use the kit for your business and client work. Please don't share or resell my original materials. <a href="/course/ai-video-editing/usage-terms/" target="_blank" rel="noopener">View the single-user license.</a></p></div></div>
+ <div class="pay"><a class="btn" href="https://buy.stripe.com/8x228t444eJ0cS55Lo53O06" target="_blank" rel="noopener">Join the course</a><div class="plan" id="plan" hidden><a class="btn" href="https://buy.stripe.com/dRmfZj7gg58q5pD2zc53O08" target="_blank" rel="noopener">Or 3 monthly payments of $99</a><p>Same total, USD 297. Available until December 31, 12 pm Vancouver time.</p></div><p class="lic">You can use the kit for your business and client work. Please don't share or resell my original materials. <a href="/course/ai-video-editing/usage-terms/" target="_blank" rel="noopener">View the single-user license.</a></p></div></div>
 </div></section>
 
 <section class="sure"><div class="w box"><h2>7-day <i>money-back guarantee.</i></h2>
@@ -384,5 +384,5 @@ setInterval(()=>{if(root.matches(':target')&&playing&&!hover&&!document.hidden)s
  function bars(){var y=innerHeight,a=h.getBoundingClientRect().bottom<y*.4,b=j.getBoundingClientRect();st.classList.toggle('on',a&&!(b.top<y*.8&&b.bottom>0))}
  addEventListener('scroll',bars,{passive:true});bars();
 })();
-</script><script>/* Year-end bonus ends Dec 31, 2026 at 12 pm Vancouver (UTC-7) = 19:00 UTC */(function(){if(Date.now()<Date.UTC(2026,11,31,19,0,0))return;var q=function(k){return document.querySelector('[data-yeb="'+k+'"]')};var b=q('bonus'),n=q('note'),t=q('both');if(b)b.textContent='Year-end bonus. It ended on December 31';if(n)n.remove();if(t)t.textContent='the live class bonus';})();</script>
+</script><script>/* 3-payment plan: shown Dec 26, 2026 12 am to Dec 31 12 pm Vancouver (UTC-7) = 07:00 to 19:00 UTC. The Stripe link closes at the same time. */(function(){var a=Date.UTC(2026,11,26,7,0,0),z=Date.UTC(2026,11,31,19,0,0),e=document.getElementById('plan');function f(){var n=Date.now();e.hidden=!(n>=a&&n<z)}if(!e)return;f();setInterval(f,30000)})();</script><script>/* Year-end bonus ends Dec 31, 2026 at 12 pm Vancouver (UTC-7) = 19:00 UTC */(function(){if(Date.now()<Date.UTC(2026,11,31,19,0,0))return;var q=function(k){return document.querySelector('[data-yeb="'+k+'"]')};var b=q('bonus'),n=q('note'),t=q('both');if(b)b.textContent='Year-end bonus. It ended on December 31';if(n)n.remove();if(t)t.textContent='the live class bonus';})();</script>
 </body></html>
