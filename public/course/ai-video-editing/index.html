@@ -198,6 +198,7 @@ details p{color:var(--cbody);padding-bottom:22px}
 #student-reviews figcaption .headshot{width:70px;height:70px;object-fit:cover;flex:none;border-radius:50%}
 #student-reviews figcaption strong{font:900 21px/1.25 Gilroy;display:block}
 #student-reviews figcaption a{color:var(--purple2);font:600 14px/1.45 Inter;text-decoration:underline;text-underline-offset:3px}
+#student-reviews figure{position:relative}#student-reviews .ph .tag{position:absolute;top:18px;right:18px;font:700 11px/1 Inter;letter-spacing:.12em;text-transform:uppercase;color:var(--purple2);border:1px dashed var(--purple2);border-radius:99px;padding:6px 10px}#student-reviews .ph{opacity:.72}#student-reviews .ph blockquote,#student-reviews .ph strong{color:#8a8494}#student-reviews .ph div.headshot{background:#dcd8e2}
 /* one or two reviews: plain cards, no carousel. The carousel comes back by itself at three */
 #student-reviews:not(:has(figure:nth-child(3))) nav{display:none}
 #student-reviews .row:not(:has(figure:nth-child(3))){width:min(1120px,100% - 44px);margin-inline:auto;padding-inline:0;overflow:visible}
@@ -260,10 +261,14 @@ details p{color:var(--cbody);padding-bottom:22px}
 <section id="student-reviews" aria-labelledby="review-title"><div class="w">
 <div><div class="over">Past Workshops</div><h2 id="review-title">In our students’ <i>own words.</i></h2></div>
 <nav aria-label="Reviews"><button aria-label="Previous review">←</button><button aria-label="Pause rotation">Ⅱ</button><button aria-label="Next review">→</button></nav></div>
-<div class="row"><figure><b aria-hidden="true">“</b><blockquote>Mia is a creative and talented AI video creator and editor. It’s clear that she has been putting hundreds of hours into every single detail about it. The result she manages to make is astonishing. Loved the workshop and the insights I got from her.</blockquote><figcaption><img class="headshot" src="media/reviews/vinicius.webp" alt="Vinícius Leandrini Magalhães" width="70" height="70" loading="lazy"><div><strong>Vinícius Leandrini Magalhães</strong><a href="https://www.studioyellow.xyz/" target="_blank" rel="noopener">Studio Yellow ↗</a></div></figcaption></figure></div></section>
+<div class="row"><figure><b aria-hidden="true">“</b><blockquote>Mia is a creative and talented AI video creator and editor. It’s clear that she has been putting hundreds of hours into every single detail about it. The result she manages to make is astonishing. Loved the workshop and the insights I got from her.</blockquote><figcaption><img class="headshot" src="media/reviews/vinicius.webp" alt="Vinícius Leandrini Magalhães" width="70" height="70" loading="lazy"><div><strong>Vinícius Leandrini Magalhães</strong><a href="https://www.studioyellow.xyz/" target="_blank" rel="noopener">Studio Yellow ↗</a></div></figcaption></figure><figure class="ph"><em class="tag">Placeholder</em><b aria-hidden="true">“</b><blockquote>Your review will go here, in your own words.</blockquote><figcaption><div class="headshot" aria-hidden="true"></div><div><strong>Your name</strong><a>Your business ↗</a></div></figcaption></figure><figure class="ph"><em class="tag">Placeholder</em><b aria-hidden="true">“</b><blockquote>Your review will go here, in your own words.</blockquote><figcaption><div class="headshot" aria-hidden="true"></div><div><strong>Your name</strong><a>Your business ↗</a></div></figcaption></figure><figure class="ph"><em class="tag">Placeholder</em><b aria-hidden="true">“</b><blockquote>Your review will go here, in your own words.</blockquote><figcaption><div class="headshot" aria-hidden="true"></div><div><strong>Your name</strong><a>Your business ↗</a></div></figcaption></figure></div></section>
 <script>
 (()=>{
-const root=document.getElementById('student-reviews'),row=root.querySelector('.row'),[prev,toggle,next]=root.querySelectorAll('button'),originals=[...row.children],n=originals.length;
+const root=document.getElementById('student-reviews'),row=root.querySelector('.row'),[prev,toggle,next]=root.querySelectorAll('button'),showPh=location.hash==='#student-reviews';
+/* placeholder cards only show on the #student-reviews link, so invited students can see the layout */
+if(!showPh)row.querySelectorAll('.ph').forEach(x=>x.remove());
+const originals=[...row.children],n=originals.length;
+addEventListener('hashchange',()=>{if((location.hash==='#student-reviews')!==showPh)location.reload()});
 if(n<3)return;
 for(const before of [true,false]){
  const copies=originals.map(x=>{const c=x.cloneNode(true);c.setAttribute('aria-hidden','true');return c});
