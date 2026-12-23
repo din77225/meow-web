@@ -23,8 +23,8 @@ p{max-width:60ch;text-wrap:pretty}
 .soft{color:var(--soft)}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 28px;background:var(--purple);color:#fff;font:600 17px/1.2 Inter;text-decoration:none;border-radius:var(--r);border:0;cursor:pointer;transition:background .16s}
-.btn:hover{background:#8d65c6}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 28px;background:var(--teal);color:var(--tealink);font:600 17px/1.2 Inter;text-decoration:none;border-radius:var(--r);border:0;cursor:pointer;transition:background .16s}
+.btn:hover{background:#4fdde3}
 .btn.line{background:transparent;box-shadow:inset 0 0 0 1.5px currentColor}.btn.line:hover{background:rgba(255,255,255,.08)}
 video,img{display:block;max-width:100%}
 
@@ -129,7 +129,7 @@ video,img{display:block;max-width:100%}
 .amt{font:900 clamp(84px,12vw,148px)/.9 Gilroy;letter-spacing:-.055em}
 .amt small{font:600 20px Inter;letter-spacing:0;margin-left:10px}
 .pay{margin:30px 0 0;max-width:420px;display:grid}.pay .lic{margin:14px 0 0;font-size:14px;line-height:1.55;max-width:42ch;opacity:.88}.pay .lic a{color:inherit;text-decoration:underline;text-underline-offset:3px;padding:2px 0}.fo-legal-links{display:flex;gap:18px;flex-wrap:wrap}.fo-legal-links a{color:inherit}
-.price .btn{background:var(--cream);color:var(--cink)}.price .btn:hover{background:#fff}.price .plan{margin:12px 0 0;display:grid}.price .plan[hidden]{display:none}.price .plan .btn{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}.price .plan .btn:hover{background:rgba(255,255,255,.12)}.price .plan p{margin:10px 0 0;font-size:14px;line-height:1.55}
+.price .btn{background:var(--teal);color:var(--tealink)}.price .btn:hover{background:#4fdde3}.price .plan{margin:12px 0 0;display:grid}.price .plan[hidden]{display:none}.price .plan .btn{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}.price .plan .btn:hover{background:rgba(255,255,255,.12)}.price .plan p{margin:10px 0 0;font-size:14px;line-height:1.55}
 
 /* guarantee */
 .sure{background:var(--ink2)}
@@ -337,6 +337,65 @@ details p{color:var(--cbody);padding-bottom:22px}
  .two .duo{grid-template-columns:1fr}.two .plus{justify-self:center;font-size:44px;line-height:.6}
  .stick .deal{display:block;font:600 13.5px/1.25 Inter;color:var(--yellow);margin-right:12px;max-width:44%}.stick{align-items:center}
 }
+
+.made{margin:12px 0 0;text-align:center;font-size:14px;color:var(--soft)}
+.go2{margin-top:clamp(28px,4vw,44px)}
+.kitfx{position:relative;aspect-ratio:1/1.02;container-type:inline-size;background:none}
+.kitfx>span{position:absolute;display:block}
+.kshadow{left:50%;bottom:9%;width:46%;height:5%;border-radius:50%;background:rgba(26,22,37,.14);transform:translateX(-50%);animation:kshadow 7s cubic-bezier(.22,1,.36,1) infinite}
+.kback{left:27%;width:46%;bottom:13%;height:44%;background:#5a3c8c;border-radius:9%/11%;transform-origin:50% 100%;animation:kback 7s cubic-bezier(.22,1,.36,1) infinite}
+.kback i{position:absolute;left:6%;top:-13%;width:38%;height:24%;background:#5a3c8c;border-radius:30% 30% 0 0/70% 70% 0 0}
+.kfront{left:25%;width:50%;bottom:13%;height:35%;background:radial-gradient(120% 100% at 28% 12%,#b292ea 0,#8f68cc 46%,#7b54b3 100%);box-shadow:inset 0 -1.6cqw 3cqw rgba(40,20,80,.18),inset 0 1cqw 1.4cqw rgba(255,255,255,.22);transform-origin:50% 100%;animation:kfront 7s cubic-bezier(.22,1,.36,1) infinite}
+.kitfx>.kface{left:50%;bottom:24%;display:flex;align-items:center;gap:4.6cqw;transform:translate(-50%,0);animation:kface 7s cubic-bezier(.22,1,.36,1) infinite}
+.kface i{width:2.6cqw;height:2.6cqw;border-radius:50%;background:#1a1625;position:relative}
+.kface i::after{content:"";position:absolute;top:120%;left:50%;width:4.4cqw;height:2.4cqw;margin-left:-2.2cqw;border-radius:50%;background:#f39ac0;opacity:0;animation:kblush 7s linear infinite}
+.kface b{width:4cqw;height:2cqw;border:.7cqw solid #1a1625;border-top:0;border-radius:0 0 4cqw 4cqw;margin-top:2.2cqw}
+.kchip{left:50%;top:45%;padding:1.2cqw 3cqw;border-radius:2.4cqw;background:var(--c);color:#1a1625;font:600 clamp(10px,4.4cqw,15px)/1.2 Inter,system-ui,sans-serif;white-space:nowrap;opacity:0;animation:kfly 7s linear infinite}
+@keyframes kfly{0%{opacity:0;transform:translate(calc(-50% + var(--sx)),calc(-50% + var(--sy))) rotate(-14deg)}2%{opacity:1}7%{opacity:1;transform:translate(calc(-50% + var(--sx)*.4),calc(-50% + var(--sy) - 12cqw)) rotate(6deg)}12.5%{opacity:1;transform:translate(-50%,-70%) rotate(0) scale(.9)}14%{opacity:0;transform:translate(-50%,40%) scale(.5)}100%{opacity:0;transform:translate(-50%,40%) scale(.5)}}
+@keyframes kfront{0%,12%{transform:scale(1.000,1.000);border-radius:10% 10% 12% 12%/14% 14% 16% 16%}15%{transform:scale(1.080,0.970);border-radius:12% 12% 14% 14%/17% 17% 20% 20%}19%{transform:scale(1.040,1.020);border-radius:12% 12% 14% 14%/17% 17% 20% 20%}25%{transform:scale(1.040,1.020);border-radius:12% 12% 14% 14%/17% 17% 20% 20%}28%{transform:scale(1.120,0.990);border-radius:14% 14% 17% 17%/20% 20% 24% 24%}32%{transform:scale(1.080,1.040);border-radius:14% 14% 17% 17%/20% 20% 24% 24%}38%{transform:scale(1.080,1.040);border-radius:14% 14% 17% 17%/20% 20% 24% 24%}41%{transform:scale(1.160,1.010);border-radius:16% 16% 19% 19%/24% 24% 28% 28%}45%{transform:scale(1.120,1.060);border-radius:16% 16% 19% 19%/24% 24% 28% 28%}51%{transform:scale(1.120,1.060);border-radius:16% 16% 19% 19%/24% 24% 28% 28%}54%{transform:scale(1.200,1.030);border-radius:18% 18% 22% 22%/27% 27% 32% 32%}58%{transform:scale(1.160,1.080);border-radius:18% 18% 22% 22%/27% 27% 32% 32%}64%{transform:scale(1.160,1.080);border-radius:18% 18% 22% 22%/27% 27% 32% 32%}67%{transform:scale(1.240,1.050);border-radius:20% 20% 24% 24%/30% 30% 36% 36%}71%{transform:scale(1.200,1.100);border-radius:20% 20% 24% 24%/30% 30% 36% 36%}92%{transform:scale(1.200,1.100);border-radius:20% 20% 24% 24%/30% 30% 36% 36%}100%{transform:scale(1.000,1.000);border-radius:10% 10% 12% 12%/14% 14% 16% 16%}}
+@keyframes kback{0%,12%{transform:scale(1.000,1.000)}15%{transform:scale(1.036,0.986)}19%{transform:scale(1.016,1.016)}25%{transform:scale(1.016,1.016)}28%{transform:scale(1.052,1.002)}32%{transform:scale(1.032,1.032)}38%{transform:scale(1.032,1.032)}41%{transform:scale(1.068,1.018)}45%{transform:scale(1.048,1.048)}51%{transform:scale(1.048,1.048)}54%{transform:scale(1.084,1.034)}58%{transform:scale(1.064,1.064)}64%{transform:scale(1.064,1.064)}67%{transform:scale(1.100,1.050)}71%{transform:scale(1.080,1.080)}92%{transform:scale(1.080,1.080)}100%{transform:scale(1.000,1.000)}}
+@keyframes kshadow{0%,12%{transform:translateX(-50%) scaleX(1.000)}15%{transform:translateX(-50%) scaleX(1.080)}19%{transform:translateX(-50%) scaleX(1.040)}25%{transform:translateX(-50%) scaleX(1.040)}28%{transform:translateX(-50%) scaleX(1.120)}32%{transform:translateX(-50%) scaleX(1.080)}38%{transform:translateX(-50%) scaleX(1.080)}41%{transform:translateX(-50%) scaleX(1.160)}45%{transform:translateX(-50%) scaleX(1.120)}51%{transform:translateX(-50%) scaleX(1.120)}54%{transform:translateX(-50%) scaleX(1.200)}58%{transform:translateX(-50%) scaleX(1.160)}64%{transform:translateX(-50%) scaleX(1.160)}67%{transform:translateX(-50%) scaleX(1.240)}71%{transform:translateX(-50%) scaleX(1.200)}92%{transform:translateX(-50%) scaleX(1.200)}100%{transform:translateX(-50%) scaleX(1.000)}}
+@keyframes kface{0%,12%{transform:translate(-50%,0.0%) scale(1.000);gap:4.6cqw}15%{transform:translate(-50%,8.0%) scale(1.020);gap:5.0cqw}19%{transform:translate(-50%,-6.0%) scale(1.020);gap:5.0cqw}25%{transform:translate(-50%,-6.0%) scale(1.020);gap:5.0cqw}28%{transform:translate(-50%,2.0%) scale(1.040);gap:5.3cqw}32%{transform:translate(-50%,-12.0%) scale(1.040);gap:5.3cqw}38%{transform:translate(-50%,-12.0%) scale(1.040);gap:5.3cqw}41%{transform:translate(-50%,-4.0%) scale(1.060);gap:5.7cqw}45%{transform:translate(-50%,-18.0%) scale(1.060);gap:5.7cqw}51%{transform:translate(-50%,-18.0%) scale(1.060);gap:5.7cqw}54%{transform:translate(-50%,-10.0%) scale(1.080);gap:6.0cqw}58%{transform:translate(-50%,-24.0%) scale(1.080);gap:6.0cqw}64%{transform:translate(-50%,-24.0%) scale(1.080);gap:6.0cqw}67%{transform:translate(-50%,-16.0%) scale(1.100);gap:6.4cqw}71%{transform:translate(-50%,-30.0%) scale(1.100);gap:6.4cqw}92%{transform:translate(-50%,-30.0%) scale(1.100);gap:6.4cqw}100%{transform:translate(-50%,0.0%) scale(1.000);gap:4.6cqw}}
+@keyframes kblush{0%,12%{opacity:0.00}15%{opacity:0.00}19%{opacity:0.00}25%{opacity:0.00}28%{opacity:0.00}32%{opacity:0.00}38%{opacity:0.00}41%{opacity:0.00}45%{opacity:0.00}51%{opacity:0.00}54%{opacity:0.30}58%{opacity:0.30}64%{opacity:0.30}67%{opacity:0.60}71%{opacity:0.60}92%{opacity:0.60}100%{opacity:0.00}}
+@media (prefers-reduced-motion:reduce){.kitfx>span,.kface i::after{animation:none}.kfront{transform:scale(1.160,1.080);border-radius:18% 18% 22% 22%/27% 27% 32% 32%}.kitfx>.kchip{display:none}}
+
+/* Taste review copy: three changes */
+@media(max-width:520px){
+ .obar .w{row-gap:0}.obar b{flex-basis:100%}.obar span{font-size:13px}
+ .top{padding-block:12px}
+ .hero.offer{padding-top:8px}
+ .hero.offer .lead{margin:14px 0 18px;font-size:17px;line-height:1.5}
+ .deal2{margin-bottom:16px}
+ .deal2 .dh{font-size:19px;margin-bottom:10px}
+ .deal2 .dh span{display:inline;margin:0 0 0 6px;font-size:14px}
+ .deal2 .dg{grid-template-columns:1fr auto 1fr;gap:6px}
+ .deal2 a{grid-template-columns:1fr;padding:10px 12px;align-self:stretch}
+ .deal2 img{display:none}
+ .deal2 a b{font-size:14.5px}
+ .deal2 em{font-size:20px;line-height:1}
+ .hero .cta{gap:8px 18px}.hero .cta .btn{flex:1 1 100%}
+}
+.cutline{margin:clamp(40px,6vw,64px) auto 0;max-width:920px}
+.cutline figcaption{font:400 17px/1.5 Inter;color:var(--soft);margin-bottom:26px}
+.cutline figcaption b{display:block;font:900 clamp(26px,3.4vw,38px)/1.1 Gilroy;letter-spacing:-.02em;color:var(--text);margin-bottom:8px;font-variant-numeric:tabular-nums}
+.tl{position:relative;font:500 13px/1.2 Inter;font-variant-numeric:tabular-nums;color:var(--soft)}
+.tl .row{position:relative;height:78px}
+.tl .name{position:absolute;left:0;top:0;font-weight:600;font-size:14px;color:var(--text)}.tl .name small{font-weight:400;font-size:13px;color:var(--soft);margin-left:8px}@media(max-width:520px){.tl .name small{display:block;margin:2px 0 0}.tl .row+.row{height:96px}.tl .row+.row .rl{top:64px}.tl .row+.row .nt{top:40px}}
+.tl .rl{position:absolute;left:0;right:0;top:46px;height:16px}
+.tl .rl::before{content:"";position:absolute;left:0;right:0;top:7px;height:2px;background:var(--line)}
+.tl i{position:absolute;top:0;height:16px;border-radius:3px;background:#f5f2f8}
+.tl i.cut{background:repeating-linear-gradient(135deg,var(--lav) 0 2px,transparent 2px 6px);box-shadow:inset 0 0 0 1.5px var(--lav)}
+.tl .lab{position:absolute;top:22px;transform:translateX(-50%);color:var(--lav);font-weight:600;white-space:nowrap}
+.tl .nt{position:absolute;top:22px;width:18px;height:18px;margin-left:-9px;border-radius:2px;background:var(--yellow);color:#1a1625;font:700 12px/18px Inter;text-align:center}
+.tl .gone{position:absolute;right:0;top:7px;border-top:2px dashed var(--lav)}
+.tl .gone em{position:absolute;left:50%;top:-24px;transform:translateX(-50%);font-style:normal;font-weight:600;color:var(--lav);white-space:nowrap}
+.tl .ax{position:relative;height:18px;margin-top:-6px;font-size:12px}
+.tl .ax span{position:absolute;transform:translateX(-50%)}.tl .ax span:first-child{transform:none}.tl .ax span:last-child{transform:translateX(-100%)}
+.cutline .vals{margin:14px 0 0;font-size:14px;line-height:1.5;color:var(--soft);max-width:70ch}
+
+/* phone pass, whole page */
+.deal2.mid .dh>span{white-space:nowrap}
+@media(max-width:520px){.kitfx{max-width:260px;margin-inline:auto}}
 </style></head><body>
 
 <div class="obar" data-offer><div class="w"><b>2 courses for the price of 1</b><span>AI Video Editing + AI Avatar. Ends December 31.</span><span class="cd" data-cd></span></div></div>
@@ -375,6 +434,7 @@ details p{color:var(--cbody);padding-bottom:22px}
  </div>
  <div class="stage">
   <div class="film"><video id="vsl" src="media/v15/sales.mp4" poster="media/v15/sales-poster.jpg" muted loop playsinline preload="metadata" aria-label="Mia explains how Claude edits her videos. 28 seconds, with captions."></video><button class="snd" type="button" id="snd">Play with sound</button></div>
+  <p class="made">Made with my AI avatar. I never filmed this one.</p>
  </div>
 </div></section>
 
@@ -397,6 +457,15 @@ details p{color:var(--cbody);padding-bottom:22px}
   <div class="say"><p>What you type</p><q>Cut the pauses. Keep my last take.</q><q>Make it look like cut-out paper.</q><q>Keep everything off my face.</q></div>
   <figure><video class="pair" src="media/v13/ba-after.mp4" poster="media/v13/ba-after.jpg" muted loop playsinline preload="metadata" aria-label="The same clip as a finished Reel, with the pauses cut, paper cut-outs and big words"></video><figcaption>Your finished Reel <small>8.5 seconds</small></figcaption></figure>
  </div>
+ <figure class="cutline" data-picture aria-labelledby="cutline-h">
+  <figcaption id="cutline-h"><b>4.5 seconds came out.</b>One &ldquo;um&rdquo;, one line said twice, and the pauses. Measured from the two clips above.</figcaption>
+  <div class="tl" aria-hidden="true">
+   <div class="row"><span class="name">Your clip</span><span class="lab" style="left:24.20%">um</span><span class="lab" style="left:46.72%">said twice</span><div class="rl"><i style="left:2.29%;width:16.03%"></i><i style="left:28.55%;width:8.40%"></i><i style="left:57.71%;width:16.18%"></i><i style="left:77.86%;width:9.31%"></i><i style="left:91.30%;width:7.18%"></i><i class="cut" style="left:22.44%;width:3.51%"></i><i class="cut" style="left:41.68%;width:10.08%"></i></div></div>
+   <div class="row"><span class="name">Your finished Reel <small>words and graphics come in as I say them</small></span><span class="nt" style="left:18.32%">1</span><span class="nt" style="left:27.48%">2</span><span class="nt" style="left:45.80%">3</span><div class="rl"><i style="left:1.07%;width:25.50%"></i><i style="left:28.40%;width:16.18%"></i><i style="left:46.11%;width:9.31%"></i><i style="left:56.79%;width:7.18%"></i><span class="gone" style="left:65.50%"><em>4.5 s shorter</em></span></div></div>
+   <div class="ax"><span style="left:0">0 s</span><span style="left:38.17%">5</span><span style="left:76.34%">10</span><span style="left:100%">13.1</span></div>
+  </div>
+  <p class="vals">Cut from the clip: the &ldquo;um&rdquo; (0.5 s, at 2.9 s), the first try at &ldquo;Find a question a customer&rdquo; (1.3 s, at 5.5 s) and 2.7 s of pauses. In the Reel, the words on screen follow my voice, and the yellow notes 1, 2 and 3 come in at about 2.4 s, 3.6 s and 6.0 s.</p>
+ </figure>
 </div></section>
 <section id="student-reviews" aria-labelledby="review-title"><div class="w">
 <div><div class="over">Past Workshops</div><h2 id="review-title">In our students’ <i>own words.</i></h2></div>
@@ -438,25 +507,23 @@ setInterval(()=>{if(playing&&!hover&&!document.hidden)shift(-1)},6000);
   <li><h3>Set it up once</h3><p>Give your AI the tools to hear, see and cut video. I show you every step.</p><q>Check my setup with this test clip.</q></li>
   <li><h3>Hand over the boring part</h3><p>The AI takes out the pauses and the lines you said twice, and keeps your best one.</p><q>Cut the pauses. Keep my last take.</q></li>
   <li><h3>Show it what you like</h3><p>Pick one of my looks, or show it a video you love. It adds words and graphics in time with your voice.</p><q>Make mine feel like this one.</q></li>
-  <li><h3>Make it look like your business</h3><p>Your colours and fonts go in one brand file. Your AI reads it before every video, so each one looks like you.</p><q>Use my brand file.</q></li>
   <li><h3>Say what to change</h3><p>Pause the draft, point at what's off, and say it in your own words, like you would to an editor.</p><q>That word is on my face. Put it behind me.</q></li>
-  <li><h3>Start the next one ahead</h3><p>The AI keeps a note of what you like, so you don't explain it again for the next video.</p><q>Remember this for next time.</q></li>
  </ol>
 </div></section>
 
 <section class="looks"><div class="w"><h2>Pick a look, <i>then make it yours.</i></h2>
  <p class="soft">You get my library of 50 video styles and effects. Pick one, give it to your AI, and it puts that look on your video. Then change the colours and words to match your brand. These are samples from my own kits.</p></div>
- <div class="rail" tabindex="0" aria-label="Style kit samples, scroll sideways">
-  <figure><video data-src="media/v12/look-redline.mp4" muted loop playsinline></video><figcaption>Redline<span>Bold, for strong hooks</span></figcaption></figure>
-  <figure><video data-src="media/v12/look-quiet.mp4" muted loop playsinline></video><figcaption>Quiet<span>Calm, one word at a time</span></figcaption></figure>
-  <figure><video data-src="media/v12/look-holo.mp4" muted loop playsinline></video><figcaption>Holo<span>For tools and tech</span></figcaption></figure>
-  <figure><video data-src="media/v12/look-matchday.mp4" muted loop playsinline></video><figcaption>Matchday<span>Like a sports show</span></figcaption></figure>
-  <figure><video data-src="media/v12/look-archive.mp4" muted loop playsinline></video><figcaption>Archive<span>Old photos, for a story</span></figcaption></figure>
+ <div class="rail" tabindex="0" aria-label="Style samples, scroll sideways">
+  <figure><video data-src="media/v16/look-honeysuckle.mp4" muted loop playsinline></video><figcaption>Honeysuckle<span>Warm light, handwritten words</span></figcaption></figure>
+  <figure><video data-src="media/v16/look-marquee.mp4" muted loop playsinline></video><figcaption>Marquee<span>Big red letters, for strong hooks</span></figcaption></figure>
   <figure><video data-src="media/v12/look-collage.mp4" muted loop playsinline></video><figcaption>Paper collage<span>Cut-out words that land on the beat</span></figcaption></figure>
-  <figure><video data-src="media/v12/look-doodle.mp4" muted loop playsinline></video><figcaption>Doodle<span>Hand-drawn lines around you</span></figcaption></figure>
+  <figure><video data-src="media/v12/look-holo.mp4" muted loop playsinline></video><figcaption>Stargaze<span>For tools and tech</span></figcaption></figure>
+  <figure><video data-src="media/v16/look-ticketstub.mp4" muted loop playsinline></video><figcaption>Ticket Stub<span>Like a sports show</span></figcaption></figure>
+  <figure><video data-src="media/v16/look-marginnotes.mp4" muted loop playsinline></video><figcaption>Margin Notes<span>Hand-drawn lines around you</span></figcaption></figure>
+  <figure><video data-src="media/v16/look-tidalink.mp4" muted loop playsinline></video><figcaption>Tidal Ink<span>Big words on calm blue</span></figcaption></figure>
   <figure><video data-src="media/v12/look-glow.mp4" muted loop playsinline></video><figcaption>Glow studio<span>Soft light, big words behind your head</span></figcaption></figure>
- <div class="go"><a class="btn" href="#join">Join the course</a><p><span data-offer>2 courses for the price of 1 until December 31. </span>7-day money-back guarantee.</p></div>
-</div>
+ </div>
+ <div class="w go go2"><a class="btn" href="#join">Join the course</a><p><span data-offer>2 courses for the price of 1 until December 31. </span>7-day money-back guarantee.</p></div>
 </section>
 
 <section class="get vB" id="get"><div class="w">
@@ -464,21 +531,19 @@ setInterval(()=>{if(playing&&!hover&&!document.hidden)shift(-1)},6000);
  <div class="cols">
   <div class="list" data-offer>
    <h3 class="band">Course 1: AI Avatar<span class="pill ok">Open now</span><em>included until December 31</em></h3>
-   <details name="get"><summary><span><b>AI Avatar course</b><small data-yeb="bonus">Learn to create your AI avatar with HeyGen</small></span></summary><div class="in"><img src="media/v11/get/av.webp" alt="The AI Avatar course" loading="lazy"><ul><li>Record yourself once, and your avatar can say the next script in your voice</li><li>Film it so your avatar looks right. A phone is enough</li><li>Get it to speak naturally, with the right pauses and tone</li><li>Connect HeyGen to Claude or ChatGPT and make videos from a chat</li></ul></div></details>
-   <details name="get"><summary><span><b>Step-by-step lessons</b><small>From recording yourself to your first avatar video</small></span></summary><div class="in solo"><ul><li>Record yourself and create your avatar</li><li>Make new looks, so one recording gives you many videos</li><li>Which HeyGen engine to pick, and what each video costs</li></ul></div></details>
-   <details name="get"><summary><span><b>AI Avatar Workflow Kit</b><small>Skills for your scripts and your voice</small></span></summary><div class="in solo"><ul><li>Create your voice profile, so the script sounds like you</li><li>Reel script and hook writing, for the words</li><li>Take the AI sound out of your text</li></ul></div></details>
-   <details name="get"><summary><span><b>Make videos by chatting</b><small>Connect HeyGen to Claude or ChatGPT</small></span></summary><div class="in solo"><ul><li>How to set it up</li><li>How to ask for a video in plain words</li></ul></div></details>
-   <details name="get"><summary><span><b>Advanced lessons</b><small>Make your avatar look and sound better</small></span></summary><div class="in solo"><ul><li>Camera angles for a multi-angle video</li><li>Fix gestures and pronunciation</li><li>Tone tags that change how a line sounds</li></ul></div></details>
+   <details name="get"><summary><span><b>AI Avatar course</b><small data-yeb="bonus">Film yourself, create your AI avatar, make your first avatar video</small></span></summary><div class="in"><img src="media/v11/get/av.webp" alt="The AI Avatar course" loading="lazy"><ul><li>How to film yourself, with the phone you have</li><li>Create your AI avatar in HeyGen</li><li>Your avatar says the next script in your voice</li></ul></div></details>
+   <details name="get"><summary><span><b>Make avatar videos by chatting</b><small>Use HeyGen inside Claude or ChatGPT</small></span></summary><div class="in solo"><ul><li>How to connect HeyGen to Claude or ChatGPT</li><li>How to ask for a video in plain words</li><li>Which HeyGen engine to pick, and what each video costs</li></ul></div></details>
+   <details name="get"><summary><span><b>Skills for your script</b><small>Ready to use. Add them and ask</small></span></summary><div class="in solo"><ul><li>Voice profile, so the script sounds like you</li><li>Reel script and hooks</li><li>Humanizer, to take the AI sound out of your text</li></ul></div></details>
+   <details name="get"><summary><span><b>Advanced techniques</b><small>Make your avatar look and sound better</small></span></summary><div class="in solo"><ul><li>Camera angles for a multi-angle video</li><li>Fix gestures and pronunciation</li><li>Tone tags that change how a line sounds</li></ul></div></details>
   </div>
   <div class="list">
    <h3 class="band"><span data-offer>Course 2: AI Video Editing</span><span data-std hidden>AI Video Editing course</span><span class="pill"><span class="live" aria-hidden="true"></span>Starts live January 7</span></h3>
-   <details name="get"><summary><span><b>AI Video Editing course</b><small>One video, from your phone to a finished Reel</small></span></summary><div class="in"><img src="media/v11/get/cls.webp" alt="The course on a laptop" loading="lazy"><ul><li>The steps in the order you do them</li><li>The recording goes in my Skool after the January 7 class</li><li>Ask questions and share drafts in the community</li></ul></div></details>
-   <details name="get"><summary><span><b><span class="live" aria-hidden="true"></span>Live class with me, January 7</b><small>Thursday, January 7, 4 to 6 pm Vancouver. Two hours online, recorded</small></span></summary><div class="in"><img src="media/v11/get/live.webp" alt="Mia teaching a live class on Zoom, sharing her editing workflow chart" loading="lazy" width="1128" height="752"><ul><li>3 pm Los Angeles, 6 pm New York, 11 pm London</li><li>Watch me edit one video from start to finish</li><li>Follow along, or just watch</li><li>Can't make it? You get the recording</li></ul></div></details>
+   <details name="get"><summary><span><b><span class="live" aria-hidden="true"></span>Live class with me, January 7</b><small>Thursday, January 7, 4 to 6 pm Vancouver. Two hours online, recorded</small></span></summary><div class="in"><img src="media/v11/get/live.webp" alt="Mia teaching a live class on Zoom, sharing her editing workflow chart" loading="lazy" width="1128" height="752"><ul><li>3 pm Los Angeles, 6 pm New York, 11 pm London</li><li>Watch me edit one video from start to finish</li><li>Follow along, or just watch</li><li>Can't make it? The recording goes in my Skool after the class</li></ul></div></details>
    
-   <details name="get"><summary><span><b>20+ selected skills that work as one system</b><small>Not a pile of prompts. One skill runs the others in order</small></span></summary><div class="in solo"><ul><li>From the script to cuts, captions, graphics and a final check</li><li>You choose: the finished video in one go, or a stop for your yes between steps</li><li>It keeps the notes you approve, so the next video starts closer to your style</li><li>Drop the folder in, and your AI knows what to do</li></ul></div></details>
-   <details name="get"><summary><span><b>My style library</b><small>50 video styles and effects you can use right away</small></span></summary><div class="in"><img src="media/v11/get/lib.webp" alt="The style library" loading="lazy"><ul><li>See each look moving before you choose</li><li>Press copy and give it to your AI</li><li>You don't have to find the words for it</li></ul></div></details>
-   <details name="get"><summary><span><b>My review page</b><small>The one I use for my own videos. Give notes with ease</small></span></summary><div class="in"><img src="media/v11/get/rev.webp" alt="The review page, with a note on a paused video" loading="lazy"><ul><li>Pause the draft, draw a box, type a note</li><li>It writes the message to your AI for you</li><li>Adapt it to your own workflow later</li></ul></div></details>
-   <p class="grow">The course begins with the live class. You get the skills, the styles and the review page that day. The recording goes in after the class, and I'll keep adding to it.</p>
+   <details name="get"><summary><span><b>My editing kit</b><small>One folder. Drop it in, and your AI knows the steps</small></span></summary><div class="in"><div class="kitfx" role="img" aria-label="A little folder that gets rounder as skills drop into it"><span class="kshadow"></span><span class="kback"><i></i></span><span class="kchip" style="--sx:-30cqw;--sy:-26cqw;--c:#6ce5e8;animation-delay:0s">cuts</span><span class="kchip" style="--sx:30cqw;--sy:-32cqw;--c:#f4d00a;animation-delay:0.9s">captions</span><span class="kchip" style="--sx:-24cqw;--sy:-38cqw;--c:#f3a6c8;animation-delay:1.8s">graphics</span><span class="kchip" style="--sx:28cqw;--sy:-24cqw;--c:#c4b0ee;animation-delay:2.7s">sound</span><span class="kchip" style="--sx:-10cqw;--sy:-40cqw;--c:#a6e8b0;animation-delay:3.6s">check</span><span class="kfront"></span><span class="kface"><i></i><b></b><i></i></span></div><ul><li>It cuts the pauses, adds captions and graphics, then checks the result</li><li>Say yes at each step, or let it run to the end</li><li>Nothing to learn by heart. You talk, it follows the steps</li></ul></div></details>
+   <details name="get"><summary><span><b>My style library</b><small>50 video styles and effects. You only need one</small></span></summary><div class="in"><img src="media/v11/get/lib.webp" alt="The style library" loading="lazy"><ul><li>See each look moving before you choose</li><li>Press copy and give it to your AI</li><li>You don't have to find the words for it</li></ul></div></details>
+   <details name="get"><summary><span><b>My review page</b><small>The one I use for my own videos. Give notes with ease</small></span></summary><div class="in"><img src="media/v11/get/rev.webp" alt="The review page, with a note on a paused video" loading="lazy"><ul><li>Pause the draft, draw a box, type a note</li><li>It writes the message to your AI for you</li></ul></div></details>
+   <p class="grow">The course begins with the live class. You get the kit, the styles and the review page that day. The recording goes in after the class, and I'll keep adding to it.</p>
    <p class="grow lic2">You can use the kit for your business and client work. Please don't share or resell my original materials. <a href="/course/ai-video-editing/usage-terms/" target="_blank" rel="noopener">View the single-user license.</a></p>
   </div>
  </div>
@@ -487,7 +552,7 @@ setInterval(()=>{if(playing&&!hover&&!document.hidden)shift(-1)},6000);
   <div class="cols">
    <div>   <details name="get"><summary><span><b>Handouts to keep</b><small>Open them while you work</small></span></summary><div class="in"><img src="media/v11/get/pdf.webp" alt="Three of the handouts" loading="lazy"><ul><li>30 hooks for business videos</li><li>The prompts I use</li><li>How to film yourself, with the phone you have</li><li>The avatar workflow, and which HeyGen engine to pick</li></ul></div></details>
 </div>
-   <div>   <details name="get"><summary><span><b>On-demand access</b><small>Watch in my Skool classroom, at your own pace</small></span></summary><div class="in solo"><ul><li>Both courses sit in one place</li><li>When I update a lesson, you get the new version</li><li>Ask your questions in the community</li></ul></div></details>
+   <div>   <details name="get"><summary><span><b>On-demand access</b><small>Watch in my Skool classroom, at your own pace</small></span></summary><div class="in solo"><ul><li>Both courses sit in one place</li><li>Ask your questions in the community</li></ul></div></details>
 </div>
   </div>
  </div>
@@ -555,7 +620,7 @@ setInterval(()=>{if(playing&&!hover&&!document.hidden)shift(-1)},6000);
  io.observe(vsl);var pr=[].slice.call(document.querySelectorAll('.pair'));pr.forEach(function(v){io.observe(v);if(calm)v.controls=true});document.querySelectorAll('.rail video').forEach(function(v){io.observe(v);if(calm)v.controls=true});
  // phone: the join bar shows after the hero and hides at the price
  var st=$('stick'),h=document.querySelector('.hero'),j=$('join');
- function bars(){var y=innerHeight,a=h.getBoundingClientRect().bottom<y*.4,b=j.getBoundingClientRect();st.classList.toggle('on',a&&!(b.top<y*.8&&b.bottom>0))}
+ function bars(){var y=innerHeight,a=h.getBoundingClientRect().bottom<y*.4,b=j.getBoundingClientRect(),c=[].some.call(document.querySelectorAll('section .btn'),function(e){var r=e.getBoundingClientRect();return r.width>0&&r.top<y-56&&r.bottom>0});st.classList.toggle('on',a&&!(b.top<y*.8&&b.bottom>0)&&!c)}
  addEventListener('scroll',bars,{passive:true});bars();
 })();
 </script><script>/* 3-payment plan: shown Dec 26, 2026 12 am Vancouver (07:00 UTC) to the end of Dec 31 Los Angeles time (Jan 1, 08:00 UTC). The Stripe link closes at the same time. */(function(){var a=Date.UTC(2026,11,26,7,0,0),z=Date.UTC(2027,0,1,8,0,0),e=document.getElementById('plan');function f(){var n=Date.now();e.hidden=!(n>=a&&n<z)}if(!e)return;f();setInterval(f,30000)})();</script><script>/* Year-end 2-for-1: ends at the end of Dec 31, 2026 Los Angeles time = Jan 1, 08:00 UTC. After that every [data-offer] goes and every [data-std] shows. */(function(){var end=Date.UTC(2027,0,1,8,0,0),off=0;function now(){return Date.now()+off}var all=function(q){return [].slice.call(document.querySelectorAll(q))};function over(){all('[data-offer]').forEach(function(e){e.remove()});all('[data-std]').forEach(function(e){e.hidden=false});var h=document.getElementById('hero');if(h)h.classList.remove('offer');var q=function(k){return document.querySelector('[data-yeb="'+k+'"]')};var b=q('bonus'),t=q('both'),c=q('c2h');if(b)b.textContent='Year-end offer. It ended on December 31';if(t)t.textContent='the live class bonus';if(c){var d=c.nextElementSibling;c.remove();if(d)d.remove()}}function tick(){var ms=end-now();if(ms<=0){over();return false}var m=Math.floor(ms/6e4),d=Math.floor(m/1440),h=Math.floor(m%1440/60),mi=m%60,tx=d>0?d+(d===1?' day ':' days ')+h+' h '+mi+' min':h+' h '+mi+' min';all('[data-cd]').forEach(function(e){e.textContent=tx});return true}if(tick())var iv=setInterval(function(){if(!tick())clearInterval(iv)},20000)})();</script>
