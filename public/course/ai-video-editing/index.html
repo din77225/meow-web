@@ -205,8 +205,141 @@ details p{color:var(--cbody);padding-bottom:22px}
 #student-reviews .row:not(:has(figure:nth-child(3))) figure{flex:1 1 0;max-width:820px}
 #student-reviews .row:not(:has(figure:nth-child(2))) blockquote{font-size:clamp(18px,2vw,23px)}
 @media(max-width:700px){#student-reviews .row:not(:has(figure:nth-child(3))){flex-direction:column}#student-reviews .w{flex-wrap:wrap;margin-bottom:20px}#student-reviews figure{padding:21px}#student-reviews blockquote{font-size:17px}#student-reviews figcaption .headshot{width:58px;height:58px}#student-reviews .row{gap:12px}}
+
+[hidden]{display:none!important}
+/* ===== year-end 2-for-1 offer (everything marked data-offer goes away after Dec 31) ===== */
+.obar{background:var(--yellow);color:var(--cink);font:600 15px/1.35 Inter}
+.obar .w{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 18px;padding-block:11px;text-align:center}
+.obar b{font:900 17px/1.2 Gilroy;letter-spacing:-.02em}
+.obar .cd{font-variant-numeric:tabular-nums;white-space:nowrap}
+.chip{display:inline-flex;align-items:center;gap:8px;font:600 14px/1 Inter;letter-spacing:.02em;padding:9px 14px;border-radius:999px;background:rgba(244,208,10,.14);color:var(--yellow);box-shadow:inset 0 0 0 1px rgba(244,208,10,.45);margin-bottom:22px}
+.chip:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--yellow)}
+.hero.offer h1{font-size:clamp(42px,5.6vw,72px)}
+.hero.offer h1 em{font-style:normal;color:var(--yellow)}
+.hero.offer .lead{margin:20px 0 24px}.hero.offer .proof{margin-top:26px}
+.hero.offer .lead b{color:var(--text);font-weight:600}
+.anchor{display:none;align-items:baseline;gap:12px;margin:-6px 0 24px;font:900 30px/1 Gilroy;letter-spacing:-.03em}
+.anchor s{color:var(--soft);font-weight:900;text-decoration-thickness:3px}.anchor small{font:500 15px Inter;color:var(--soft);letter-spacing:0}
+.pricetop .anchor{display:flex}
+.cta .cd{font:500 15px/1.4 Inter;color:var(--soft)}.cta .cd b{color:var(--text);font-variant-numeric:tabular-nums}
+.stage .c1tag{position:absolute;left:12px;top:12px;z-index:2;font:600 13px/1 Inter;padding:9px 12px;border-radius:999px;background:rgba(19,16,23,.82);color:#fff}
+.stage .c1tag b{color:var(--yellow);font-weight:600;margin-right:6px}
+.stamp{position:absolute;z-index:3;right:-46px;top:-30px;width:124px;height:124px;border-radius:50%;background:var(--yellow);color:var(--cink);display:grid;place-content:center;text-align:center;transform:rotate(9deg);font:900 34px/.9 Gilroy;letter-spacing:-.04em;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.stamp small{display:block;font:600 12px/1.2 Inter;letter-spacing:.01em;margin-top:6px}
+.c2{position:absolute;z-index:3;left:-150px;bottom:56px;width:236px;background:var(--cream);color:var(--cink);border-radius:14px;padding:12px 12px 14px;box-shadow:0 18px 44px rgba(0,0,0,.5);text-decoration:none}
+.c2 img{width:100%;height:auto;border-radius:8px;background:#131017;aspect-ratio:3/2;object-fit:contain}
+.c2 span{display:block;font:600 12px/1 Inter;letter-spacing:.02em;color:var(--purple);margin:12px 2px 5px}
+.c2 b{display:block;font:900 20px/1.1 Gilroy;letter-spacing:-.03em;margin-inline:2px}
+.c2 i{display:block;font:500 13.5px/1.35 Inter;font-style:normal;color:var(--cbody);margin:4px 2px 0}
+.two{background:var(--ink2);padding-block:clamp(64px,8vw,104px)}
+.two .head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px 40px;margin-bottom:clamp(28px,4vw,48px)}
+.two .head p{color:var(--soft);max-width:40ch}
+.two .duo{display:grid;grid-template-columns:1fr auto 1fr;gap:clamp(14px,2.4vw,28px);align-items:stretch}
+.two article{background:var(--cream);color:var(--cink);border-radius:16px;padding:clamp(18px,2.4vw,28px);display:flex;flex-direction:column}
+.two article img{width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:var(--ink);border-radius:10px;padding:14px}
+.two article span{font:600 13px/1 Inter;letter-spacing:.03em;color:var(--purple);margin:20px 0 8px}
+.two article h3{font:900 clamp(24px,2.6vw,32px)/1.05 Gilroy;letter-spacing:-.035em}
+.two article p{color:var(--cbody);margin:8px 0 14px;font-size:16.5px}
+.two article ul{list-style:none;padding:0;display:grid;gap:8px;font-size:15.5px;color:var(--cbody)}
+.two article li{padding-left:22px;position:relative}.two article li:before{content:"";position:absolute;left:2px;top:.62em;width:9px;height:2px;background:var(--purple)}
+.two article .solo{margin-top:auto;padding-top:18px;font:600 15px/1.3 Inter;color:var(--cink);display:none}
+.pricetop .two article .solo{display:block}
+.two .plus{align-self:center;font:900 54px/1 Gilroy;color:var(--yellow)}
+.two .sum{margin-top:clamp(18px,2.4vw,28px);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 28px;padding:clamp(18px,2.4vw,26px) clamp(20px,3vw,34px);border-radius:16px;background:var(--yellow);color:var(--cink)}
+.two .sum b{font:900 clamp(24px,3vw,36px)/1.05 Gilroy;letter-spacing:-.035em}
+.two .sum small{display:block;font:500 15.5px/1.4 Inter;margin-top:6px}
+.two .sum .btn{background:var(--cink);color:#fff}.two .sum .btn:hover{background:#2c2540}
+.two .sum .num{display:none}.pricetop .two .sum .num{display:inline}
+.get .list h3 em{font-style:normal;font-weight:500;color:var(--cbody);font-size:15px;margin-left:8px}
+.price .rows{list-style:none;padding:0;margin-top:26px;max-width:440px;font-size:18px}
+.price .rows li{display:flex;justify-content:space-between;gap:20px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.28)}
+.price .rows li b{font-weight:600;white-space:nowrap}
+.price .was{font:900 clamp(34px,4.6vw,56px)/1 Gilroy;letter-spacing:-.04em;opacity:.72;text-decoration:line-through;text-decoration-thickness:4px;margin-bottom:4px}
+.price .until{margin:14px 0 22px;font-size:16.5px;max-width:36ch}.price .until b{font-variant-numeric:tabular-nums}
+.stick .deal{display:none}
+
+.gline svg,.gl2 svg{width:18px;height:18px;vertical-align:-3px;margin-right:7px}
+.list .lic2{font-size:14px;margin-top:8px}.list .lic2 a{color:inherit}
+.fo .fo-main{display:none}
+.fo .fo-base{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.fo .fo-base .fo-socials{display:flex;flex-direction:row;gap:20px;align-items:center}
+
+.last .lead2{margin:18px auto 0;max-width:40ch;color:var(--soft);font-size:19px}
+.deal2.mid{margin:26px auto 0;max-width:none;text-align:center}.deal2.mid .dh{margin:0}.deal2.mid .dh span{font-variant-numeric:tabular-nums}
+.btn.big{min-height:64px;padding:0 44px;font-size:19px}
+.last .go{margin-top:26px}
+/* footer: three icons in a row, logo, legal */
+.fo .fo-label,.fo .fo-socials a span:not(.fo-skool),.fo .fo-contact{display:none}
+.fo .fo-links{justify-content:center}.fo .fo-socials{display:flex;flex-direction:row;gap:22px;align-items:center}
+.fo .fo-main{padding-block:28px 8px}
+
+.get.vB .w{display:block}
+.get .ctr{text-align:center}.get .ctr h2{margin-inline:auto}.get .ctr .all{width:min(860px,100%);height:auto;margin:28px auto 4px}
+.get .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:8px clamp(28px,4vw,56px);align-items:start;margin-top:28px}
+.get.vB .list h3.band{margin-top:0}
+.get .both{margin-top:36px}.get .both .cols{margin-top:0}
+.get .list .grow{border-top:0;margin-top:16px}
+.ba figcaption small{display:block;font:400 14px/1.4 Inter;color:var(--soft);margin-top:2px}
+
+.trust{border-block:1px solid var(--line);background:var(--ink2)}
+.trust .w{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px clamp(24px,5vw,64px);padding-block:20px}
+.trust a,.trust .g7{display:flex;align-items:center;gap:12px;text-decoration:none;min-height:48px}
+.trust a:hover b{color:var(--lav)}
+.trust .me{width:44px;height:44px;border-radius:50%;border:2px solid #73d8d8;object-fit:cover}
+.trust b{display:block;font:700 19px/1.15 Inter;letter-spacing:-.03em}
+.trust small{display:flex;align-items:center;gap:5px;font-size:13px;color:var(--soft);margin-top:3px}.trust small svg{width:15px;height:15px;color:#ff6868}
+.trust .g7{flex-direction:column;align-items:flex-start;gap:0;justify-content:center}
+.hero.offer{padding-bottom:clamp(40px,6vw,72px)}
+.want{margin:clamp(56px,7vw,88px) auto 0;padding-top:clamp(40px,5vw,60px);border-top:1px solid var(--line);text-align:center;max-width:24em;font-size:clamp(28px,3.4vw,44px)}
+.want:before{content:"";display:block;width:44px;height:3px;background:var(--yellow);margin:0 auto 28px}
+#student-reviews figure.soon{background:#ebe7f0;border:1.5px dashed #c9c2d6;justify-content:center}
+#student-reviews figure.soon blockquote{color:#7d768c;font-style:italic}
+#student-reviews figure.soon strong{color:#8a8494;font-weight:500}
+#student-reviews figure.soon div.headshot{background:#d9d3e3}
+.live{display:inline-block;width:9px;height:9px;border-radius:50%;background:#ff3b3b;margin-right:8px;vertical-align:middle;position:relative;top:-1px;animation:livep 1.8s ease-out infinite}
+@keyframes livep{0%{box-shadow:0 0 0 0 rgba(255,59,59,.55)}100%{box-shadow:0 0 0 9px rgba(255,59,59,0)}}
+@media(prefers-reduced-motion:reduce){.live{animation:none}}
+.gline{font:600 15px/1.4 Inter;margin:14px 0 0}
+.go{display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:clamp(36px,5vw,56px);text-align:center}
+.go p{font-size:15px;color:var(--soft);max-width:none}
+.last{text-align:center;padding-block:clamp(64px,8vw,104px);border-top:1px solid var(--line)}
+.last h2{margin-inline:auto}.last .go{margin-top:30px}
+.fo .fo-main>div:nth-child(1),.fo .fo-main>div:nth-child(2),.fo .fo-base a[href*="gumroad"]{display:none}
+.fo .fo-main{display:block}.fo .fo-links{display:flex;flex-wrap:wrap;gap:20px 56px;justify-content:space-between;align-items:flex-end}
+
+.b7{display:table;font:600 14px/1 Inter;letter-spacing:0;background:var(--yellow);color:var(--cink);padding:9px 13px;border-radius:999px;margin-bottom:18px}
+.list h3.band{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;background:var(--purple);color:#fff;font:600 18px/1.3 Inter;padding:13px 16px;border-radius:10px;margin:40px 0 4px}
+.list h3.band:first-child{margin-top:6px}
+.list h3.band em{font-style:normal;font-weight:400;font-size:14.5px;color:rgba(255,255,255,.82);margin:0}
+.list h3.band.soft2{background:#e7dff5;color:var(--purple2)}
+.pill{font:600 13px/1 Inter;padding:7px 11px;border-radius:999px;background:var(--yellow);color:var(--cink);white-space:nowrap}
+.pill.ok{background:var(--teal);color:var(--tealink)}
+.list .grow{font-size:15.5px;color:var(--cbody);margin:12px 2px 0;max-width:52ch}
+
+.deal2{margin:0 0 26px;max-width:540px}
+.deal2 .dh{display:block;font:900 21px/1.2 Gilroy;letter-spacing:-.025em;color:var(--yellow);margin-bottom:12px}
+.deal2 .dh span{font:500 15px/1.3 Inter;letter-spacing:0;color:var(--soft);margin-left:8px}
+.deal2 .dg{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center}
+.deal2 a{display:grid;grid-template-columns:92px 1fr;gap:12px;align-items:center;text-decoration:none;padding:8px;border-radius:12px;background:var(--ink2);box-shadow:inset 0 0 0 1px var(--line)}
+.deal2 a:hover{box-shadow:inset 0 0 0 1px rgba(244,208,10,.6)}
+.deal2 img{width:92px;height:auto;aspect-ratio:3/2;object-fit:contain;background:#0d0b10;border-radius:7px;padding:3px}
+.deal2 a b{display:block;font:600 15px/1.25 Inter;letter-spacing:-.01em}
+.deal2 a small{display:block;font:400 13px/1.3 Inter;color:var(--soft);margin-top:3px}
+.deal2 em{font:900 28px/1 Gilroy;font-style:normal;color:var(--yellow)}
+@media(max-width:520px){.trust .w{flex-direction:column;align-items:flex-start;width:max-content;gap:8px}.deal2 .dg{grid-template-columns:1fr;gap:6px}.deal2 em{justify-self:center;line-height:.7}.deal2 .dh span{display:block;margin:4px 0 0}}
+.deal2 em{font-size:26px}}
+@media(max-width:1240px){.c2{left:-40px}.stamp{right:-18px}}
+@media(max-width:860px){
+ .obar{font-size:14px}.obar b{font-size:16px}
+ .c2{left:-14px;bottom:-34px;width:172px;padding:8px 8px 10px}.c2 span{font-size:10.5px;margin-top:9px}.c2 b{font-size:17px}.c2 i{display:none}
+ .stamp{right:-10px;top:-22px;width:98px;height:98px;font-size:27px}.stamp small{font-size:10.5px;margin-top:4px}
+ .hero.offer .stage{margin-top:20px;margin-bottom:40px;width:min(86%,340px)}
+ .two .duo{grid-template-columns:1fr}.two .plus{justify-self:center;font-size:44px;line-height:.6}
+ .stick .deal{display:block;font:600 13.5px/1.25 Inter;color:var(--yellow);margin-right:12px;max-width:44%}.stick{align-items:center}
+}
 </style></head><body>
 
+<div class="obar" data-offer><div class="w"><b>2 courses for the price of 1</b><span>AI Video Editing + AI Avatar. Ends December 31.</span><span class="cd" data-cd></span></div></div>
 <header class="w top"><a class="brand" href="https://miameow.ai"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 140" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
   
   <path class="m" stroke-width="15" d="M62 104 C61.5 84, 63 60, 67.5 42 C69.5 33.5, 79 32.5, 84 41 C92 51.5, 102 64.5, 110 72 C118 64.5, 128 51.5, 136 41 C141 32.5, 150.5 33.5, 152.5 42 C157 60, 158.5 84, 158 104"/>
@@ -223,50 +356,57 @@ details p{color:var(--cbody);padding-bottom:22px}
 </svg>mia meow</a><a class="join" href="#join">Join the course</a></header>
 
 <main>
-<section class="hero"><div class="w g">
+<section class="hero offer" id="hero"><div class="w g">
  <div>
-  <h1>You do the talking. <i>AI does the editing.</i></h1>
-  <p class="lead">A course for business owners who need videos and don't want to become editors. Film yourself on your phone, tell the AI what you want in plain words, and check the draft before you post.</p>
+  <h1 data-offer>You do the talking. <i>AI does the rest.</i></h1>
+  <h1 data-std hidden>You do the talking. <i>AI does the editing.</i></h1>
+  <p class="lead" data-offer>Short talking-head videos for your business, without becoming an editor. I'll give you the system I use for my own videos: make your AI avatar, then edit your videos by chatting with Claude or ChatGPT.</p>
+  <p class="lead" data-std hidden>A course for business owners who need videos and don't want to become editors. Film yourself on your phone, tell the AI what you want in plain words, and check the draft before you post.</p>
+  <div class="deal2" data-offer>
+   <b class="dh">2 courses for the price of 1 <span>until December 31</span></b>
+   <div class="dg">
+    <a href="#get"><img src="media/v11/get/av.webp" alt="" width="861" height="574"><span><b>AI Avatar course</b><small>Open now</small></span></a>
+    <em aria-hidden="true">+</em>
+    <a href="#get"><img src="media/v11/get/cls.webp" alt="" width="966" height="645"><span><b>AI Video Editing course</b><small><span class="live" aria-hidden="true"></span>Live January 7</small></span></a>
+   </div>
+  </div>
   <div class="cta"><a class="btn" href="#join">Join the course</a><a class="more" href="#get">See what you get</a></div>
-  <div class="proof"><a href="https://www.youtube.com/@miameowai" target="_blank" rel="noopener"><img class="me" src="media/v11/mia-youtube-profile.webp" width="48" height="48" alt=""><span><b>23K+</b><small><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="5" fill="currentColor"/><path d="m10 8 6 4-6 4Z" fill="#131017"/></svg>YouTube subscribers</small></span></a><a href="https://www.skool.com/ai-creator-labs-2150/about" target="_blank" rel="noopener"><span class="fo-skool"><img src="media/v11/skool-logo.webp" alt="Skool"></span><span><b>1,000+ creators</b><small>Skool community</small></span></a></div>
-  <dl class="when"><dt>Bonus live class</dt><dd>Thursday, January 7, online, 2 hours, recorded</dd><dt>4 to 6 pm Vancouver</dt><dd>3 pm Los Angeles, 6 pm New York, 11 pm London</dd></dl>
+
  </div>
  <div class="stage">
-  <div class="note n1"><b>1</b>Cut my pauses.</div>
-  <div class="note n2"><b>2</b>Put that word behind me.</div>
   <div class="film"><video id="vsl" src="media/v12/sales.mp4?v=2" poster="media/v12/sales-poster.jpg" muted loop playsinline preload="metadata" aria-label="Mia explains how Claude edits her videos. 32 seconds, with captions."></video><button class="snd" type="button" id="snd">Play with sound</button></div>
  </div>
 </div></section>
 
-<section class="brands" aria-labelledby="bh"><h2 id="bh">Brands I’ve worked with</h2><div class="belt"><ul><li><img src="media/brands/openart.webp" alt="OpenArt"></li><li><img src="media/brands/artlist.svg" alt="Artlist"></li><li><img src="media/brands/heygen.svg" alt="HeyGen"></li><li><img src="media/brands/lovart.svg" alt="Lovart"></li><li><img src="media/brands/agent-opus.svg" alt="Agent Opus"></li><li><img src="media/brands/envato.svg" alt="Envato"></li><li><img src="media/brands/dzine.svg" alt="Dzine"></li><li><img src="media/brands/fish-audio.png" alt=""><span>Fish Audio</span></li><li><img src="media/brands/tripo.png" alt=""><span>Tripo Studio</span></li><li><img src="media/brands/3d-ai-studio.png" alt=""><span>3D AI Studio</span></li></ul><ul aria-hidden="true"><li><img src="media/brands/openart.webp" alt=""></li><li><img src="media/brands/artlist.svg" alt=""></li><li><img src="media/brands/heygen.svg" alt=""></li><li><img src="media/brands/lovart.svg" alt=""></li><li><img src="media/brands/agent-opus.svg" alt=""></li><li><img src="media/brands/envato.svg" alt=""></li><li><img src="media/brands/dzine.svg" alt=""></li><li><img src="media/brands/fish-audio.png" alt=""><span>Fish Audio</span></li><li><img src="media/brands/tripo.png" alt=""><span>Tripo Studio</span></li><li><img src="media/brands/3d-ai-studio.png" alt=""><span>3D AI Studio</span></li></ul></div></section>
+<div class="trust"><div class="w"><a href="https://www.youtube.com/@miameowai" target="_blank" rel="noopener"><img class="me" src="media/v11/mia-youtube-profile.webp" width="48" height="48" alt=""><span><b>23K+</b><small><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="5" fill="currentColor"/><path d="m10 8 6 4-6 4Z" fill="#131017"/></svg>YouTube subscribers</small></span></a><a href="https://www.skool.com/ai-creator-labs-2150/about" target="_blank" rel="noopener"><span class="fo-skool"><img src="media/v11/skool-logo.webp" alt="Skool"></span><span><b>1,200+ creators</b><small>Skool community</small></span></a></div></div>
 
 <section class="why"><div class="w">
  <h2>You know your business needs videos. <i>So why aren't you posting?</i></h2>
  <ul>
-  <li><h3>You don't have the evening for it</h3><p>You've been with customers all day. Editing software is the last thing you want to open.</p></li>
-  <li><h3>An editor is one more person to manage</h3><p>You explain the idea, wait for a draft, send notes, then wait again. And you pay for it every time.</p></li>
+  <li><h3>You don't have time to film</h3><p>Some weeks there's no quiet hour to set up the phone and record. So nothing goes out.</p></li>
+  <li><h3>You don't want to open editing software</h3><p>You've been with customers all day. Learning an editing app is the last thing you want to do tonight, and an editor is one more person to manage and pay.</p></li>
   <li><h3>It doesn't look like your business</h3><p>You tried a template. Now your video looks like everyone else's, and nothing like your shop, your studio or you.</p></li>
  </ul>
  <p class="want">You want to say what you know, look like a business people can trust, and get back to work.</p>
 </div></section>
 
 <section class="shift"><div class="w">
- <div class="head"><h2>Same clip. <i>Before and after.</i></h2><p class="soft">On the left, a plain clip of me talking. On the right, the same clip after I told the AI what I wanted. No editing software to learn.</p></div>
+ <div class="head"><h2>Same clip. <i>Before and after.</i></h2><p class="soft">On the left, a plain clip with the pauses, an “um” and a line said twice. On the right, the same clip after I told the AI what I wanted. It happens in the Claude or ChatGPT you already use, so there's no editing app to learn or pay for.</p></div>
  <div class="ba">
-  <figure><video class="pair" src="media/v12/before.mp4" poster="media/v12/before.jpg" muted loop playsinline preload="metadata" aria-label="The raw clip: Mia talking in her room"></video><figcaption>Your clip</figcaption></figure>
-  <div class="say"><p>What you type</p><q>Make it look like cut-out paper.</q><q>Put the big words above my head.</q><q>Keep everything off my face.</q></div>
-  <figure><video class="pair" src="media/v12/look-collage.mp4" poster="media/v12/after.jpg" muted loop playsinline preload="metadata" aria-label="The same clip as a finished Reel, with paper cut-outs and big words"></video><figcaption>Your finished Reel</figcaption></figure>
+  <figure><video class="pair" src="media/v13/ba-before.mp4" poster="media/v13/ba-before.jpg" muted loop playsinline preload="metadata" aria-label="The raw clip: Mia talking in her room"></video><figcaption>Your clip <small>13 seconds</small></figcaption></figure>
+  <div class="say"><p>What you type</p><q>Cut the pauses. Keep my last take.</q><q>Make it look like cut-out paper.</q><q>Keep everything off my face.</q></div>
+  <figure><video class="pair" src="media/v13/ba-after.mp4" poster="media/v13/ba-after.jpg" muted loop playsinline preload="metadata" aria-label="The same clip as a finished Reel, with the pauses cut, paper cut-outs and big words"></video><figcaption>Your finished Reel <small>8.5 seconds</small></figcaption></figure>
  </div>
 </div></section>
 <section id="student-reviews" aria-labelledby="review-title"><div class="w">
 <div><div class="over">Past Workshops</div><h2 id="review-title">In our students’ <i>own words.</i></h2></div>
 <nav aria-label="Reviews"><button aria-label="Previous review">←</button><button aria-label="Pause rotation">Ⅱ</button><button aria-label="Next review">→</button></nav></div>
-<div class="row"><figure><b aria-hidden="true">“</b><blockquote>Mia is a creative and talented AI video creator and editor. It’s clear that she has been putting hundreds of hours into every single detail about it. The result she manages to make is astonishing. Loved the workshop and the insights I got from her.</blockquote><figcaption><img class="headshot" src="media/reviews/vinicius.webp" alt="Vinícius Leandrini Magalhães" width="70" height="70" loading="lazy"><div><strong>Vinícius Leandrini Magalhães</strong><a href="https://www.studioyellow.xyz/" target="_blank" rel="noopener">Studio Yellow ↗</a></div></figcaption></figure><figure class="ph"><em class="tag">Placeholder</em><b aria-hidden="true">“</b><blockquote>Your review will go here, in your own words.</blockquote><figcaption><div class="headshot" aria-hidden="true"></div><div><strong>Your name</strong><a>Your business ↗</a></div></figcaption></figure><figure class="ph"><em class="tag">Placeholder</em><b aria-hidden="true">“</b><blockquote>Your review will go here, in your own words.</blockquote><figcaption><div class="headshot" aria-hidden="true"></div><div><strong>Your name</strong><a>Your business ↗</a></div></figcaption></figure><figure class="ph"><em class="tag">Placeholder</em><b aria-hidden="true">“</b><blockquote>Your review will go here, in your own words.</blockquote><figcaption><div class="headshot" aria-hidden="true"></div><div><strong>Your name</strong><a>Your business ↗</a></div></figcaption></figure></div></section>
+<div class="row"><figure><b aria-hidden="true">“</b><blockquote>Mia is a creative and talented AI video creator and editor. It’s clear that she has been putting hundreds of hours into every single detail about it. The result she manages to make is astonishing. Loved the workshop and the insights I got from her.</blockquote><figcaption><img class="headshot" src="media/reviews/vinicius.webp" alt="Vinícius Leandrini Magalhães" width="70" height="70" loading="lazy"><div><strong>Vinícius Leandrini Magalhães</strong><a href="https://www.studioyellow.xyz/" target="_blank" rel="noopener">Studio Yellow ↗</a></div></figcaption></figure><figure class="soon"><blockquote>More student reviews are on the way.</blockquote><figcaption><div class="headshot" aria-hidden="true"></div><div><strong>After the January 7 class</strong></div></figcaption></figure><figure class="soon"><blockquote>More student reviews are on the way.</blockquote><figcaption><div class="headshot" aria-hidden="true"></div><div><strong>After the January 7 class</strong></div></figcaption></figure><figure class="ph"><em class="tag">Placeholder</em><b aria-hidden="true">“</b><blockquote>Your review will go here, in your own words.</blockquote><figcaption><div class="headshot" aria-hidden="true"></div><div><strong>Your name</strong><a>Your business ↗</a></div></figcaption></figure><figure class="ph"><em class="tag">Placeholder</em><b aria-hidden="true">“</b><blockquote>Your review will go here, in your own words.</blockquote><figcaption><div class="headshot" aria-hidden="true"></div><div><strong>Your name</strong><a>Your business ↗</a></div></figcaption></figure><figure class="ph"><em class="tag">Placeholder</em><b aria-hidden="true">“</b><blockquote>Your review will go here, in your own words.</blockquote><figcaption><div class="headshot" aria-hidden="true"></div><div><strong>Your name</strong><a>Your business ↗</a></div></figcaption></figure></div></section>
 <script>
 (()=>{
 const root=document.getElementById('student-reviews'),row=root.querySelector('.row'),[prev,toggle,next]=root.querySelectorAll('button'),showPh=location.hash==='#student-reviews';
 /* placeholder cards only show on the #student-reviews link, so invited students can see the layout */
-if(!showPh)row.querySelectorAll('.ph').forEach(x=>x.remove());
+row.querySelectorAll(showPh?'.soon':'.ph').forEach(x=>x.remove());
 const originals=[...row.children],n=originals.length;
 addEventListener('hashchange',()=>{if((location.hash==='#student-reviews')!==showPh)location.reload()});
 if(n<3)return;
@@ -293,19 +433,19 @@ setInterval(()=>{if(playing&&!hover&&!document.hidden)shift(-1)},6000);
 
 
 <section class="learn" id="learn"><div class="w">
- <div class="head"><h2>How you'll make <i>your first one.</i></h2><p class="soft">One video, from the clip on your phone to a Reel you can post. Watch me do it live on January 7, or follow the recording when you have time.</p></div>
+ <div class="head"><h2><span class="b7"><span class="live" aria-hidden="true"></span>AI Video Editing course · starts live January 7</span>How you'll make <i>your first one.</i></h2><p class="soft">This is what we do together in the live class on January 7: one video, from a clip of you or your avatar to a Reel you can post. Can't make it? Follow the recording when you have time.</p></div>
  <ol class="lessons">
   <li><h3>Set it up once</h3><p>Give your AI the tools to hear, see and cut video. I show you every step.</p><q>Check my setup with this test clip.</q></li>
   <li><h3>Hand over the boring part</h3><p>The AI takes out the pauses and the lines you said twice, and keeps your best one.</p><q>Cut the pauses. Keep my last take.</q></li>
   <li><h3>Show it what you like</h3><p>Pick one of my looks, or show it a video you love. It adds words and graphics in time with your voice.</p><q>Make mine feel like this one.</q></li>
-  <li><h3>Make it look like your business</h3><p>Your colours, your fonts, your logo. No brand yet? There's a short extra lesson to build a simple one with AI.</p><q>Use my brand file.</q></li>
+  <li><h3>Make it look like your business</h3><p>Your colours and fonts go in one brand file. Your AI reads it before every video, so each one looks like you.</p><q>Use my brand file.</q></li>
   <li><h3>Say what to change</h3><p>Pause the draft, point at what's off, and say it in your own words, like you would to an editor.</p><q>That word is on my face. Put it behind me.</q></li>
   <li><h3>Start the next one ahead</h3><p>The AI keeps a note of what you like, so you don't explain it again for the next video.</p><q>Remember this for next time.</q></li>
  </ol>
 </div></section>
 
 <section class="looks"><div class="w"><h2>Pick a look, <i>then make it yours.</i></h2>
- <p class="soft" style="margin-top:20px">Choose the one that suits your business, then put your own colours and words in it. These are samples from my own kits.</p></div>
+ <p class="soft">You get my library of 50 video styles and effects. Pick one, give it to your AI, and it puts that look on your video. Then change the colours and words to match your brand. These are samples from my own kits.</p></div>
  <div class="rail" tabindex="0" aria-label="Style kit samples, scroll sideways">
   <figure><video data-src="media/v12/look-redline.mp4" muted loop playsinline></video><figcaption>Redline<span>Bold, for strong hooks</span></figcaption></figure>
   <figure><video data-src="media/v12/look-quiet.mp4" muted loop playsinline></video><figcaption>Quiet<span>Calm, one word at a time</span></figcaption></figure>
@@ -315,68 +455,92 @@ setInterval(()=>{if(playing&&!hover&&!document.hidden)shift(-1)},6000);
   <figure><video data-src="media/v12/look-collage.mp4" muted loop playsinline></video><figcaption>Paper collage<span>Cut-out words that land on the beat</span></figcaption></figure>
   <figure><video data-src="media/v12/look-doodle.mp4" muted loop playsinline></video><figcaption>Doodle<span>Hand-drawn lines around you</span></figcaption></figure>
   <figure><video data-src="media/v12/look-glow.mp4" muted loop playsinline></video><figcaption>Glow studio<span>Soft light, big words behind your head</span></figcaption></figure>
- </div>
+ <div class="go"><a class="btn" href="#join">Join the course</a><p><span data-offer>2 courses for the price of 1 until December 31. </span>7-day money-back guarantee.</p></div>
+</div>
 </section>
 
-<section class="get" id="get"><div class="w g">
- <div class="side"><h2>Here's everything <i>you get.</i></h2><img class="all" src="media/v11/get/all.webp" alt="The class on a laptop, the style library, the review page, the AI Avatar course, a finished video on a phone and the handouts" loading="lazy"></div>
- <div class="list">
-  <h3>What you learn</h3>
-  <div>
-   <details name="get" open><summary><span><b>AI Video Editing course</b><small>One video, from your phone to a finished Reel</small></span></summary><div class="in"><img src="media/v11/get/cls.webp" alt="The course on a laptop" loading="lazy"><ul><li>The steps in the order you do them</li><li>The recording goes in my Skool right after the January 7 class</li><li>Ask questions and share drafts in the community</li></ul></div></details>
-   <details name="get"><summary><span><b>Build your brand</b><small>For when you have no brand yet, or it lives in your head</small></span></summary><div class="in"><img src="media/v13/design-md.webp" alt="A brand file for a made-up plant shop, with three colours, two fonts and how it should feel, next to a title card in those colours" loading="lazy"><ul><li>Pull your colours and fonts out of what you already have, or start from zero</li><li>AI gives you three directions to choose from. It never picks for you</li><li>Save it all in one file your AI reads before every video</li></ul></div></details>
+<section class="get vB" id="get"><div class="w">
+ <div class="ctr"><h2>Here's everything <i>you get.</i></h2><img class="all" src="media/v11/get/all.webp" alt="The class on a laptop, the style library, the review page, the AI Avatar course, a finished video on a phone and the handouts" loading="lazy"></div>
+ <div class="cols">
+  <div class="list" data-offer>
+   <h3 class="band">Course 1: AI Avatar<span class="pill ok">Open now</span><em>included until December 31</em></h3>
+   <details name="get"><summary><span><b>AI Avatar course</b><small data-yeb="bonus">Learn to create your AI avatar with HeyGen</small></span></summary><div class="in"><img src="media/v11/get/av.webp" alt="The AI Avatar course" loading="lazy"><ul><li>Record yourself once, and your avatar can say the next script in your voice</li><li>Film it so your avatar looks right. A phone is enough</li><li>Get it to speak naturally, with the right pauses and tone</li><li>Connect HeyGen to Claude or ChatGPT and make videos from a chat</li></ul></div></details>
+   <details name="get"><summary><span><b>Step-by-step lessons</b><small>From recording yourself to your first avatar video</small></span></summary><div class="in solo"><ul><li>Record yourself and create your avatar</li><li>Make new looks, so one recording gives you many videos</li><li>Which HeyGen engine to pick, and what each video costs</li></ul></div></details>
+   <details name="get"><summary><span><b>AI Avatar Workflow Kit</b><small>Skills for your scripts and your voice</small></span></summary><div class="in solo"><ul><li>Create your voice profile, so the script sounds like you</li><li>Reel script and hook writing, for the words</li><li>Take the AI sound out of your text</li></ul></div></details>
+   <details name="get"><summary><span><b>Make videos by chatting</b><small>Connect HeyGen to Claude or ChatGPT</small></span></summary><div class="in solo"><ul><li>How to set it up</li><li>How to ask for a video in plain words</li></ul></div></details>
+   <details name="get"><summary><span><b>Advanced lessons</b><small>Make your avatar look and sound better</small></span></summary><div class="in solo"><ul><li>Camera angles for a multi-angle video</li><li>Fix gestures and pronunciation</li><li>Tone tags that change how a line sounds</li></ul></div></details>
   </div>
-  <h3>What you use</h3>
-  <div>
-   <details name="get"><summary><span><b>20+ skills that work as one system</b><small>Not a pile of prompts. One skill runs the others in order</small></span></summary><div class="in solo"><ul><li>From the script to cuts, captions, graphics and a final check</li><li>You choose: the finished video in one go, or a stop for your yes between steps</li><li>It keeps the notes you approve, so the next video starts closer to your style</li><li>Drop the folder in, and your AI knows what to do</li></ul></div></details>
-   <details name="get"><summary><span><b>50 video styles and effects</b><small>So you never start from a blank page</small></span></summary><div class="in"><img src="media/v11/get/lib.webp" alt="The style library" loading="lazy"><ul><li>See each look moving before you choose</li><li>Press copy and give it to your AI</li><li>You don't have to find the words for it</li></ul></div></details>
-   <details name="get"><summary><span><b>My review page</b><small>Give notes without writing a long message</small></span></summary><div class="in"><img src="media/v11/get/rev.webp" alt="The review page, with a note on a paused video" loading="lazy"><ul><li>Pause the draft, draw a box, type a note</li><li>It writes the message to your AI for you</li></ul></div></details>
-   <details name="get"><summary><span><b>Handouts to keep</b><small>Open them while you work</small></span></summary><div class="in"><img src="media/v11/get/pdf.webp" alt="Three of the handouts" loading="lazy"><ul><li>30 hooks for business videos</li><li>The prompts I use</li><li>How to film yourself, with the phone you have</li><li>The avatar workflow, and which HeyGen engine to pick</li></ul></div></details>
+  <div class="list">
+   <h3 class="band"><span data-offer>Course 2: AI Video Editing</span><span data-std hidden>AI Video Editing course</span><span class="pill"><span class="live" aria-hidden="true"></span>Starts live January 7</span></h3>
+   <details name="get"><summary><span><b>AI Video Editing course</b><small>One video, from your phone to a finished Reel</small></span></summary><div class="in"><img src="media/v11/get/cls.webp" alt="The course on a laptop" loading="lazy"><ul><li>The steps in the order you do them</li><li>The recording goes in my Skool after the January 7 class</li><li>Ask questions and share drafts in the community</li></ul></div></details>
+   <details name="get"><summary><span><b><span class="live" aria-hidden="true"></span>Live class with me, January 7</b><small>Thursday, January 7, 4 to 6 pm Vancouver. Two hours online, recorded</small></span></summary><div class="in"><img src="media/v11/get/live.webp" alt="Mia teaching a live class on Zoom, sharing her editing workflow chart" loading="lazy" width="1128" height="752"><ul><li>3 pm Los Angeles, 6 pm New York, 11 pm London</li><li>Watch me edit one video from start to finish</li><li>Follow along, or just watch</li><li>Can't make it? You get the recording</li></ul></div></details>
+   
+   <details name="get"><summary><span><b>20+ selected skills that work as one system</b><small>Not a pile of prompts. One skill runs the others in order</small></span></summary><div class="in solo"><ul><li>From the script to cuts, captions, graphics and a final check</li><li>You choose: the finished video in one go, or a stop for your yes between steps</li><li>It keeps the notes you approve, so the next video starts closer to your style</li><li>Drop the folder in, and your AI knows what to do</li></ul></div></details>
+   <details name="get"><summary><span><b>My style library</b><small>50 video styles and effects you can use right away</small></span></summary><div class="in"><img src="media/v11/get/lib.webp" alt="The style library" loading="lazy"><ul><li>See each look moving before you choose</li><li>Press copy and give it to your AI</li><li>You don't have to find the words for it</li></ul></div></details>
+   <details name="get"><summary><span><b>My review page</b><small>The one I use for my own videos. Give notes with ease</small></span></summary><div class="in"><img src="media/v11/get/rev.webp" alt="The review page, with a note on a paused video" loading="lazy"><ul><li>Pause the draft, draw a box, type a note</li><li>It writes the message to your AI for you</li><li>Adapt it to your own workflow later</li></ul></div></details>
+   <p class="grow">The course begins with the live class. You get the skills, the styles and the review page that day. The recording goes in after the class, and I'll keep adding to it.</p>
+   <p class="grow lic2">You can use the kit for your business and client work. Please don't share or resell my original materials. <a href="/course/ai-video-editing/usage-terms/" target="_blank" rel="noopener">View the single-user license.</a></p>
   </div>
-  <h3>Bonuses</h3>
-  <div>
-   <details name="get"><summary><span><b>Live class with me, January 7</b><small>Two hours online, with time for your questions</small></span></summary><div class="in"><img src="media/v11/get/live.webp" alt="Mia teaching a live class on Zoom, sharing her editing workflow chart" loading="lazy" width="1128" height="752"><ul><li>Watch me edit one video from start to finish</li><li>Follow along, or just watch</li><li>Can't make it? You get the recording</li></ul></div></details>
-   <details name="get"><summary><span><b>AI Avatar course</b><small data-yeb="bonus">Year-end bonus. Included when you join by December 31</small></span></summary><div class="in"><img src="media/v11/get/av.webp" alt="The AI Avatar course" loading="lazy"><ul><li>Record yourself once, and your avatar can say the next script in your voice</li><li>Film it so your avatar looks right. A phone is enough</li><li>Get it to speak naturally, with the right pauses and tone</li><li>Connect HeyGen to Claude or ChatGPT and make videos from a chat</li></ul></div></details>
-   </div>
+ </div>
+ <div class="both list">
+  <h3 class="band soft2"><span data-offer>With both courses</span><span data-std hidden>Also included</span></h3>
+  <div class="cols">
+   <div>   <details name="get"><summary><span><b>Handouts to keep</b><small>Open them while you work</small></span></summary><div class="in"><img src="media/v11/get/pdf.webp" alt="Three of the handouts" loading="lazy"><ul><li>30 hooks for business videos</li><li>The prompts I use</li><li>How to film yourself, with the phone you have</li><li>The avatar workflow, and which HeyGen engine to pick</li></ul></div></details>
+</div>
+   <div>   <details name="get"><summary><span><b>On-demand access</b><small>Watch in my Skool classroom, at your own pace</small></span></summary><div class="in solo"><ul><li>Both courses sit in one place</li><li>When I update a lesson, you get the new version</li><li>Ask your questions in the community</li></ul></div></details>
+</div>
+  </div>
  </div>
 </div></section>
 
 <section class="price" id="join"><div class="w g">
- <div><h2>Join the <i>course.</i></h2>
- <p>Everything on the list above: the course, the brand lesson, the tools and <span data-yeb="both">both bonuses</span>.</p><p>You also get a place in my Skool community, so you can ask me when you're stuck.</p><p data-yeb="note"><b>Year-end bonus:</b> join by December 31, and the AI Avatar course is included.</p></div>
- <div><div class="amt">$297<small>USD</small></div>
- <div class="pay"><a class="btn" href="https://buy.stripe.com/8x228t444eJ0cS55Lo53O06" target="_blank" rel="noopener">Join the course</a><div class="plan" id="plan" hidden><a class="btn" href="https://buy.stripe.com/dRmfZj7gg58q5pD2zc53O08" target="_blank" rel="noopener">Or 3 monthly payments of $99</a><p>Same total, USD 297. Available until December 31.</p></div><p class="lic">You can use the kit for your business and client work. Please don't share or resell my original materials. <a href="/course/ai-video-editing/usage-terms/" target="_blank" rel="noopener">View the single-user license.</a></p></div></div>
+ <div><h2><span data-offer>2 courses. <i>1 price.</i></span><span data-std hidden>Join the <i>course.</i></span></h2>
+ <ul class="rows" data-offer><li><span>AI Avatar course, open now</span><b>USD 297</b></li><li><span>AI Video Editing course, starts live January 7</span><b>USD 297</b></li><li><span>Live class January 7, the toolkit and handouts</span><b>included</b></li></ul>
+ <p data-std hidden>Everything on the list above: the course, the tools and <span data-yeb="both">both bonuses</span>.</p><p data-std hidden>You also get a place in my Skool community, so you can ask me when you're stuck.</p></div>
+ <div><div class="was" data-offer aria-label="Usual total, USD 594">$594</div><div class="amt">$297<small>USD</small></div>
+ <p class="until" data-offer>Both courses until the end of December 31. From January 1, USD 297 is the AI Video Editing course only. <b data-cd></b> left.</p>
+ <div class="pay"><a class="btn" href="https://buy.stripe.com/8x228t444eJ0cS55Lo53O06" target="_blank" rel="noopener">Join the course</a><div class="plan" id="plan" hidden><a class="btn" href="https://buy.stripe.com/dRmfZj7gg58q5pD2zc53O08" target="_blank" rel="noopener">Or 3 monthly payments of $99</a><p>Same total, USD 297, for both courses. Available until December 31.</p></div><p class="gline"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5c0 4.6 3 8.3 7 10 4-1.7 7-5.4 7-10V6l-7-3Z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>7-day money-back guarantee. No questions asked.</p><p class="lic"><a href="/course/ai-video-editing/usage-terms/" target="_blank" rel="noopener">Single-user license</a></p></div></div>
 </div></section>
 
 <section class="sure"><div class="w box"><h2>7-day <i>money-back guarantee.</i></h2>
  <p>If the course isn't for you, tell me by January 14, 7 days after the live class, and I'll refund you in full. No questions asked. If you feel like telling me what I could do better next time, I'd really appreciate it.</p></div></section>
 
+<section class="brands" aria-labelledby="bh"><h2 id="bh">Brands I’ve worked with</h2><div class="belt"><ul><li><img src="media/brands/openart.webp" alt="OpenArt"></li><li><img src="media/brands/artlist.svg" alt="Artlist"></li><li><img src="media/brands/heygen.svg" alt="HeyGen"></li><li><img src="media/brands/lovart.svg" alt="Lovart"></li><li><img src="media/brands/agent-opus.svg" alt="Agent Opus"></li><li><img src="media/brands/envato.svg" alt="Envato"></li><li><img src="media/brands/dzine.svg" alt="Dzine"></li><li><img src="media/brands/fish-audio.png" alt=""><span>Fish Audio</span></li><li><img src="media/brands/tripo.png" alt=""><span>Tripo Studio</span></li><li><img src="media/brands/3d-ai-studio.png" alt=""><span>3D AI Studio</span></li></ul><ul aria-hidden="true"><li><img src="media/brands/openart.webp" alt=""></li><li><img src="media/brands/artlist.svg" alt=""></li><li><img src="media/brands/heygen.svg" alt=""></li><li><img src="media/brands/lovart.svg" alt=""></li><li><img src="media/brands/agent-opus.svg" alt=""></li><li><img src="media/brands/envato.svg" alt=""></li><li><img src="media/brands/dzine.svg" alt=""></li><li><img src="media/brands/fish-audio.png" alt=""><span>Fish Audio</span></li><li><img src="media/brands/tripo.png" alt=""><span>Tripo Studio</span></li><li><img src="media/brands/3d-ai-studio.png" alt=""><span>3D AI Studio</span></li></ul></div></section>
+
 <section class="mia"><div class="w"><div class="g">
  <div><h2>Hi, I'm Mia.</h2>
- <p>I'm a creator and marketer, and I run my own studio. So I know what it's like when making the video is one more job on the list. I test AI tools in my own work, then share what worked on YouTube.</p>
- <p>I stopped paying for editing software three months ago. This course is how I edit now, including the video at the top of this page.</p></div>
+ <p>I've worked in marketing for over a decade, and I run my own studio. These days I make AI video tutorials on YouTube, and AI platforms partner with me to teach their tools. I test new tools in my own work first, then share what worked.</p>
+ <p>So I know what it's like when making the video is one more job on your list, and not one you want.</p>
+ <p>A few months ago I stopped using traditional editing software. What surprised me wasn't only the time. It's how making a video feels now: I say the idea, and I'm not digging through folders and files to find things. There's a lot less back and forth.</p>
+ <p>Until now I've mostly shared my AI workflows in private workshops. This is the first time I'm opening one to the public online. I made it for people who run a business and don't have a team for video, and I'd love to show you how I work.</p></div>
  <div class="pics"><img src="media/mia-speech-slide.webp" alt="Mia presenting a slide on stage" loading="lazy"><img src="media/mia-speech-room.webp" alt="Mia speaking to a full room" loading="lazy"><img src="media/mia-speech-portrait.webp" alt="Mia with a microphone" loading="lazy"></div></div>
 </div></section>
 
 <section class="faq"><div class="w g"><h2>Questions <i>people ask.</i></h2><div>
  <details><summary>I don't want to edit. Is this still for me?</summary><p>Yes, that's who I made it for. You film, you say what you want, and you check the draft. The AI does the cutting, the captions and the graphics. It still needs your eye: the first draft usually needs a few notes before it's ready to post.</p></details>
  <details><summary>Do I need to know how to edit?</summary><p>No. The course assumes you've never opened editing software.</p></details>
- <details><summary>I don't have a brand or a logo. Is that a problem?</summary><p>No. You can make your first video without one. When you're ready, the brand lesson helps you choose your colours, fonts and style with AI.</p></details>
+ <details><summary>I don't have a brand or a logo. Is that a problem?</summary><p>No. You can make your first video without one. If you already have colours and fonts, you put them in one brand file and your AI uses them.</p></details>
  <details><summary>What do I need?</summary><p>A computer, a phone, and a paid Claude or ChatGPT plan, from about USD 20 a month. HeyGen is separate, and only needed if you want to make an avatar. I teach on a Mac.</p></details>
  <details><summary>Can I learn this on YouTube?</summary><p>You can. You can learn pretty much anything on the internet now. What you're learning here is my system, and I give you the material I use so you can set it up and get started. If you join live, I'll answer your questions as best I can.</p></details>
  <details><summary>Does it have to be Claude?</summary><p>No. You can also use ChatGPT's Codex. ChatGPT 6.3 is exceptionally good at watching and listening to video. I teach on Claude, so a few screens will look different.</p></details>
  <details><summary>What if I can't make it on January 7?</summary><p>You can watch the recording, and ask your questions in Skool.</p></details>
  <details><summary>Do I have to use an avatar?</summary><p>No. You can use your own talking head video.</p></details>
- <details><summary>What happens after I pay?</summary><p>You get an email with the class time and the link to my Skool community.</p></details>
+ <details><summary>What happens after I pay?</summary><p>You get an email with the class time and the link to my Skool community.<span data-offer> Once you are in, I open the AI Avatar course for you, so you can start with that. The AI Video Editing course and its toolkit begin at the live class on January 7.</span> If you don't see your course in Skool, email me at <a href="mailto:mia@miameow.ai">mia@miameow.ai</a>.</p></details>
 </div></div></section>
+
+<section class="last"><div class="w"><h2>Ready to make <i>your first one?</i></h2>
+ <p class="lead2"><span data-offer>Start the AI Avatar course now. Then edit your first video with me, live, on January 7.</span><span data-std hidden>Edit your first video with me, live, on January 7.</span></p>
+ <div class="deal2 mid" data-offer><b class="dh">2 courses for the price of 1 <span>ends in <span data-cd></span></span></b></div>
+ <div class="go"><a class="btn big" href="#join">Join the course</a><p class="gl2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5c0 4.6 3 8.3 7 10 4-1.7 7-5.4 7-10V6l-7-3Z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>7-day money-back guarantee. No questions asked.</p></div>
+</div></section>
 </main>
 <footer class="fo"><div class="w"><div class="fo-main"><div class="fo-portrait"><img src="media/v11/mia-youtube-profile.webp" width="112" height="112" alt="Mia’s YouTube profile" loading="lazy"><span class="fo-signature">Mia</span></div>
 <div><span class="fo-label">More on YouTube</span><h2>Find your next<br>AI tutorial.</h2><p>Practical tutorials for creating AI images and videos.</p><a class="fo-button" href="https://www.youtube.com/@miameowai" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="5" fill="currentColor"/><path d="m10 8 6 4-6 4Z" fill="#c9adeb"/></svg>Watch on YouTube <svg class="fo-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
-<div class="fo-links"><span class="fo-label">Find me here</span><nav class="fo-socials" aria-label="Social links"><a href="https://www.youtube.com/@miameowai" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="5" fill="currentColor"/><path d="m10 8 6 4-6 4Z" fill="#261d32"/></svg><span>YouTube</span></a><a href="https://www.instagram.com/miameowai/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/></svg><span>Instagram</span></a><a href="https://www.skool.com/ai-creator-labs-2150/about" target="_blank" rel="noopener" aria-label="Skool"><span class="fo-skool"><img src="media/v11/skool-logo.webp" alt=""></span></a></nav>
+<div class="fo-links"><span class="fo-label">Find me here</span>
 <div class="fo-contact"><span class="fo-label">Business inquiries</span><a class="fo-email" href="mailto:mia@miameow.ai">mia@miameow.ai<svg class="fo-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div></div></div>
-<div class="fo-base"><a class="fo-brand" href="https://miameow.ai" aria-label="Mia Meow home"><img src="media/v11/logo-teal.svg" width="63" height="40" alt=""><span>mia meow</span></a><a href="https://miameowai.gumroad.com/" target="_blank" rel="noopener">Prompts &amp; downloads <svg class="fo-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+<div class="fo-base"><a class="fo-brand" href="https://miameow.ai" aria-label="Mia Meow home"><img src="media/v11/logo-teal.svg" width="63" height="40" alt=""><span>mia meow</span></a><nav class="fo-socials" aria-label="Social links"><a href="https://www.youtube.com/@miameowai" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="5" fill="currentColor"/><path d="m10 8 6 4-6 4Z" fill="#261d32"/></svg><span>YouTube</span></a><a href="https://www.instagram.com/miameowai/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/></svg><span>Instagram</span></a><a href="https://www.skool.com/ai-creator-labs-2150/about" target="_blank" rel="noopener" aria-label="Skool"><span class="fo-skool"><img src="media/v11/skool-logo.webp" alt=""></span></a></nav><a href="https://miameowai.gumroad.com/" target="_blank" rel="noopener">Prompts &amp; downloads <svg class="fo-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
 <div class="fo-legal"><span>© 2026 Mia Meow</span><span>AI workflows for creators</span><div class="fo-legal-links"><a href="/course/ai-video-editing/usage-terms/">Course materials license</a><a href="https://miameow.ai/privacy.html">Privacy policy</a></div></div></div></footer>
-<div class="stick" id="stick"><a class="btn" href="#join">Join the course</a></div>
+<div class="stick" id="stick"><span class="deal" data-offer>2 courses for the price of 1. Ends Dec 31</span><a class="btn" href="#join">Join the course</a></div>
 
 <script>
 (function(){
@@ -388,11 +552,11 @@ setInterval(()=>{if(playing&&!hover&&!document.hidden)shift(-1)},6000);
  snd.onclick=function(){if(!loud){loud=true;vsl.muted=false;vsl.currentTime=0;play(vsl);snd.textContent='Sound off'}else quiet()};
  // only play what is on screen
  var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){if(v.dataset.src&&!v.src)v.src=v.dataset.src;if(!calm)play(v)}else v.pause()})},{threshold:.25});
- io.observe(vsl);var pr=[].slice.call(document.querySelectorAll('.pair'));pr.forEach(function(v){io.observe(v);if(calm)v.controls=true});pr[0].addEventListener('timeupdate',function(){if(Math.abs(pr[0].currentTime-pr[1].currentTime)>.15&&!pr[1].seeking)pr[1].currentTime=pr[0].currentTime});document.querySelectorAll('.rail video').forEach(function(v){io.observe(v);if(calm)v.controls=true});
+ io.observe(vsl);var pr=[].slice.call(document.querySelectorAll('.pair'));pr.forEach(function(v){io.observe(v);if(calm)v.controls=true});document.querySelectorAll('.rail video').forEach(function(v){io.observe(v);if(calm)v.controls=true});
  // phone: the join bar shows after the hero and hides at the price
  var st=$('stick'),h=document.querySelector('.hero'),j=$('join');
  function bars(){var y=innerHeight,a=h.getBoundingClientRect().bottom<y*.4,b=j.getBoundingClientRect();st.classList.toggle('on',a&&!(b.top<y*.8&&b.bottom>0))}
  addEventListener('scroll',bars,{passive:true});bars();
 })();
-</script><script>/* 3-payment plan: shown Dec 26, 2026 12 am Vancouver (07:00 UTC) to the end of Dec 31 Los Angeles time (Jan 1, 08:00 UTC). The Stripe link closes at the same time. */(function(){var a=Date.UTC(2026,11,26,7,0,0),z=Date.UTC(2027,0,1,8,0,0),e=document.getElementById('plan');function f(){var n=Date.now();e.hidden=!(n>=a&&n<z)}if(!e)return;f();setInterval(f,30000)})();</script><script>/* Year-end bonus ends at the end of Dec 31, 2026 Los Angeles time = Jan 1, 08:00 UTC */(function(){if(Date.now()<Date.UTC(2027,0,1,8,0,0))return;var q=function(k){return document.querySelector('[data-yeb="'+k+'"]')};var b=q('bonus'),n=q('note'),t=q('both');if(b)b.textContent='Year-end bonus. It ended on December 31';if(n)n.remove();if(t)t.textContent='the live class bonus';})();</script>
+</script><script>/* 3-payment plan: shown Dec 26, 2026 12 am Vancouver (07:00 UTC) to the end of Dec 31 Los Angeles time (Jan 1, 08:00 UTC). The Stripe link closes at the same time. */(function(){var a=Date.UTC(2026,11,26,7,0,0),z=Date.UTC(2027,0,1,8,0,0),e=document.getElementById('plan');function f(){var n=Date.now();e.hidden=!(n>=a&&n<z)}if(!e)return;f();setInterval(f,30000)})();</script><script>/* Year-end 2-for-1: ends at the end of Dec 31, 2026 Los Angeles time = Jan 1, 08:00 UTC. After that every [data-offer] goes and every [data-std] shows. */(function(){var end=Date.UTC(2027,0,1,8,0,0),off=0;function now(){return Date.now()+off}var all=function(q){return [].slice.call(document.querySelectorAll(q))};function over(){all('[data-offer]').forEach(function(e){e.remove()});all('[data-std]').forEach(function(e){e.hidden=false});var h=document.getElementById('hero');if(h)h.classList.remove('offer');var q=function(k){return document.querySelector('[data-yeb="'+k+'"]')};var b=q('bonus'),t=q('both'),c=q('c2h');if(b)b.textContent='Year-end offer. It ended on December 31';if(t)t.textContent='the live class bonus';if(c){var d=c.nextElementSibling;c.remove();if(d)d.remove()}}function tick(){var ms=end-now();if(ms<=0){over();return false}var m=Math.floor(ms/6e4),d=Math.floor(m/1440),h=Math.floor(m%1440/60),mi=m%60,tx=d>0?d+(d===1?' day ':' days ')+h+' h '+mi+' min':h+' h '+mi+' min';all('[data-cd]').forEach(function(e){e.textContent=tx});return true}if(tick())var iv=setInterval(function(){if(!tick())clearInterval(iv)},20000)})();</script>
 </body></html>
